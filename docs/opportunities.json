@@ -35,7 +35,7 @@
       "published": "2026-11-25T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.366631+00:00"
+    "fetched_at": "2026-12-08T17:42:03.760280+00:00"
   },
   {
     "id": "0b63142b2b81",
@@ -73,13 +73,13 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.366789+00:00"
+    "fetched_at": "2026-12-08T17:42:03.760555+00:00"
   },
   {
-    "id": "a788dc3741a4",
+    "id": "d31f11d286cb",
     "source": "Signal:Biovac",
     "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from EU loan - thesamaja.com",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTE9iVWFVV0t4Sm1WYVkzNDl0eE1oaWZGMXVBQ0hZdnRIdk1fQWNDVmtXNGNZMkYyX2FaLWh2QVVVY1J5Z3dxcVp2cWtJSEdNOE8zOF9zYnI5Z0NXYXM2UXpzR3dwbXBBWDI1UzdQZmZ1ZF84aUE2X3gwdHNPSkJQa2wtbXNac29oSHYzd25JRThqa2lFTTZCS2VuMHlNSWhONHV3WTYwUWRsckhBVFI3ZjJoRGkxdXBtdUI2SExvQi1MTWU3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0xoYzBkN0tHTnZMMTJXTFFHaUh1RVZWckF1UW1sYllGM05JcDNPREJDc3F1eTd5eUhuYXFHZXprNDJKalZoSDJ0TTVZcmcyV1JTS3ExaFJ2US1OX1hJWFZXLUlhYUVSM1F3dGg3OU5ZZTZ6M3RQbDFYLWdxVC1jRmZ3bExITlU0RDFvY0txcndWeUZORUYwMzd3bEg4NVppTUtwNVNUa1RaSFdHR19NcXZ1SDlnNDRGZFV3Z2FNY1gyUzhqbHpGa2dQdTltVURX?oc=5",
     "country": "ZA",
     "deadline": null,
     "deadline_days": null,
@@ -108,26 +108,26 @@
     },
     "raw": {
       "manufacturer": "Biovac",
-      "published": "2026-11-26T02:06:44+00:00",
+      "published": "2026-11-25T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.368867+00:00"
+    "fetched_at": "2026-12-08T17:42:03.760676+00:00"
   },
   {
-    "id": "6bf253f07f5b",
-    "source": "TED",
-    "title": "Belgium – Company health services – La fourniture d’un service externe pour la prévention et la protection au travail (SEPPT).",
-    "url": "https://ted.europa.eu/en/notice/694901-2026",
-    "country": "BE",
-    "deadline": null,
-    "deadline_days": null,
+    "id": "4f11abdc1721",
+    "source": "World Bank",
+    "title": "Preparation of Detailed Engineering Designs and Environmental and Social Impact Assessment (ESIA) including Environmental, Social Management Plan (ESMP) and Associated E&S Instruments for a Sustainable Integrated Solid Waste Management System (Lump Sum)",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483868",
+    "country": "MI",
+    "deadline": "2027-01-30",
+    "deadline_days": 53,
     "value_usd": null,
-    "description": "SNCB. La fourniture d’un service externe pour la prévention et la protection au travail (SEPPT), tel que prévu par la loi et le Code du bien-être au travail. Il sera fait appel au SEPPT pour la surveillance de la santé de notre personnel (y compris les attestations médicales et psychologiques dans le cadre de la réglementation ferroviaire), la gestion des risques (y compris les interventions psychosociales formelles), les visites des lieux de travail et d’autres services relevant des 7 domaines du bien-être prévus par la législation. Un élément important dans le cadre du présent marché est que la collaboration est également soumise à des dispositions légales spécifiques. Compte tenu de la nature et de l’ampleur des activités de la SNCB, l’accent de la future mission portera sur le volet médical, en particulier la surveillance de la santé. Environ 80 % des membres du personnel exercent une fonction de sécurité telle que définie dans la législation relative au bien-être, tandis qu’environ 50 % exercent une fonction de sécurité ferroviaire. Pour les fonctions de sécurité ferroviaire, telles que les conducteurs de train, les accompagnateurs de train et d’autres fonctions comportant des tâches critiques pour la sécurité, les attestations requises ne peuvent être délivrées que par un centre médico-psychologique agréé par le SSICF. Le futur fournisseur devra dès lors disposer d’un tel agrément ou être disposé à l’obtenir. En moyenne, environ 15 900 examens médicaux et psychologiques",
+    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Pacific Islands Regional Oceanscape Program - Second Phase for Economic Resilience: Federated States. Country: Micronesia, Federated States of. Reference: FM-NORMA-579997-CS-QCBS.",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
       "regulatory": 0,
-      "procurement": 2,
+      "procurement": 0,
       "mel": 4
     },
     "fit_total": 4,
@@ -145,9 +145,11 @@
       "eligibility": ""
     },
     "raw": {
-      "ted_publication_number": "694901-2026"
+      "wb_notice_type": "Request for Expression of Interest",
+      "wb_project_id": "P178237",
+      "wb_reference": "FM-NORMA-579997-CS-QCBS"
     },
-    "fetched_at": "2026-12-07T18:30:32.357220+00:00"
+    "fetched_at": "2026-12-08T17:42:03.759065+00:00"
   },
   {
     "id": "8cdf3c620e08",
@@ -185,7 +187,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.366466+00:00"
+    "fetched_at": "2026-12-08T17:42:03.760149+00:00"
   },
   {
     "id": "a8937d32ea5d",
@@ -223,7 +225,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.366963+00:00"
+    "fetched_at": "2026-12-08T17:42:03.760407+00:00"
   },
   {
     "id": "3c1e4e10bd09",
@@ -261,7 +263,7 @@
       "published": "2026-11-25T23:03:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.368672+00:00"
+    "fetched_at": "2026-12-08T17:42:03.762118+00:00"
   },
   {
     "id": "7957d095f782",
@@ -299,7 +301,7 @@
       "published": "2026-07-24T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-07T18:30:32.371737+00:00"
+    "fetched_at": "2026-12-08T17:42:03.764129+00:00"
   },
   {
     "id": "c0b78a3adf25",
@@ -308,9 +310,9 @@
     "url": "https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI",
     "country": "_LMIC",
     "deadline": "2027-03-01",
-    "deadline_days": 84,
+    "deadline_days": 83,
     "value_usd": null,
-    "description": "Learn more about our work and how we help accelerate the global health response. Explore how our investments are shaping disease responses. Financial grants to accelerate innovation in global health. Learn more about the difference our work makes in the lives of people in low- and middle-income countries. External evaluations provide independent assessments of our work. Explore the technologies and interventions we're working on. Explore how innovation and partnerships have transformed access to quality health products – and the work that lies ahead. See where our work is being mentioned in the media world. Resources for journalists and media representatives. Explore upcoming speaking engagements and events. Call for expressions of interest (EOI) – Stage 2: Expanding access to quality-assured caffeine citrate for the management of apnea of prematurity Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration Generic lenacapavir set to expand access to HIV prevention in Zambia When extreme heat becomes a pregnancy risk A small device could transform access to testing for multiple diseases A smart investment: The economics of saving mothers Unitaid extends investment in hepatitis C prevention for people who inject drugs The evidence behind medicines made",
+    "description": "Learn more about our work and how we help accelerate the global health response. Explore how our investments are shaping disease responses. Financial grants to accelerate innovation in global health. Learn more about the difference our work makes in the lives of people in low- and middle-income countries. External evaluations provide independent assessments of our work. Explore the technologies and interventions we're working on. Explore how innovation and partnerships have transformed access to quality health products – and the work that lies ahead. See where our work is being mentioned in the media world. Resources for journalists and media representatives. Explore upcoming speaking engagements and events. How pooled testing could help expand access to tuberculosis (TB) testing MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Call for expressions of interest (EOI) – Stage 2: Expanding access to quality-assured caffeine citrate for the management of apnea of prematurity MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration When extreme heat becomes a pregnancy risk A small device could transform access to testing for multiple diseases A smart investment: The econom",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
@@ -333,7 +335,81 @@
       "eligibility": ""
     },
     "raw": {},
-    "fetched_at": "2026-12-07T18:30:32.353650+00:00"
+    "fetched_at": "2026-12-08T17:42:03.749744+00:00"
+  },
+  {
+    "id": "fec2ac8c8656",
+    "source": "TED",
+    "title": "Finland – Pharmaceutical products – Lääkevalmisteet ja niihin rinnastettavat valmisteet DPS",
+    "url": "https://ted.europa.eu/en/notice/699220-2026",
+    "country": "FI",
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "Sansia Oy. Sansia Oy perustaa dynaamisen hankintajärjestelmän, jonka kautta hankitaan tilaajien tarpeiden mukaisesti erillishankintoina lääkkeitä ja niihin rinnastettavia valmisteita. Tässä järjestelmässä on tarkoitus kilpailuttaa erillishankintoina lääkevalmisteita, joilla ei syystä tai toisesta ole voimassa oleva sopimusta kilpailutettujen lääkekilpailutusten osalta tai markkinatilanne on muuttunut kesken sopimuskauden hintaa merkittävästi alentavasti, jonka vuoksi edeltävä sopimus tullaan irtisanomaan ja kilpailuttamaan uudelleen. Tällaisia tilanteita voi tulla muun muassa patentin raukeamisen yhteydessä, kun markkinoille tulee uusia valmisteita, tai kansallinen sopimus päättyy tai jostakin syystä kesken sopimuskauden valmisteen sopimus on päättynyt. Hankittavat lääkevalmisteet ja niihin rinnastettavat tuotteet määritellään tarkemmin kussakin dynaamisen hankintajärjestelmän sisäisessä kilpailutuksessa. Tämän järjestelmän sisällä varataan mahdollisuus kilpailuttaa kaikki lääkevalmisteet ja niihin rinnastettavat valmisteet. Tämä on hankintaa koskeva osallistumispyyntö. Sansia Oy varaa mahdollisuuden hankkia DPS:n kautta, mitä tahansa ATC-koodiryhmiin kuuluvia lääkevalmisteita tai niihin rinnastettavia valmisteita. Kilpailutettavat lääkkeet ryhmitellään viimeisimmän ATC-luokituksen mukaisesti. Tätä dynaamista hankintajärjestelmää voivat käyttää kaikki Sansian omistaja-asiakkaat (ajantasainen listaus https://www.sansia.fi/yritys/omistajat.html). Ensisijaisesti tämän järjestelm",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 3,
+      "procurement": 2,
+      "mel": 0
+    },
+    "fit_total": 3,
+    "fit_top_area": "regulatory",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "ted_publication_number": "699220-2026"
+    },
+    "fetched_at": "2026-12-08T17:42:03.753727+00:00"
+  },
+  {
+    "id": "96cc9dd2ad53",
+    "source": "World Bank",
+    "title": "Consultancy for the Preparation of an Analytical Report on the Older Population in OECS Data for Decision Making (DDM) Project Beneficiary Countries",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00420546",
+    "country": "OE",
+    "deadline": "2026-12-08",
+    "deadline_days": 0,
+    "value_usd": null,
+    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: OECS Data for Decision Making (DDM) Project. Country: OECS Countries. Reference: LC-OECS COMMISSION-531027-CS-INDV.",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 2,
+      "mel": 0
+    },
+    "fit_total": 2,
+    "fit_top_area": "procurement",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": true,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "wb_notice_type": "Request for Expression of Interest",
+      "wb_project_id": "P174986",
+      "wb_reference": "LC-OECS COMMISSION-531027-CS-INDV"
+    },
+    "fetched_at": "2026-12-08T17:42:03.758900+00:00"
   },
   {
     "id": "e1d1b7e29962",
@@ -342,7 +418,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485900",
     "country": "TU",
     "deadline": "2026-12-17",
-    "deadline_days": 10,
+    "deadline_days": 9,
     "value_usd": null,
     "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Project Preparation for Pacific Island Countries Teacher Upgrading and Resourcing for the Early Year. Country: Tuvalu. Reference: TV-MEYS-584105-CS-INDV.",
     "fit_per_area": {
@@ -371,7 +447,7 @@
       "wb_project_id": "P182093",
       "wb_reference": "TV-MEYS-584105-CS-INDV"
     },
-    "fetched_at": "2026-12-07T18:30:32.364673+00:00"
+    "fetched_at": "2026-12-08T17:42:03.759623+00:00"
   },
   {
     "id": "a8d24871376e",
@@ -380,7 +456,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485881",
     "country": "UG",
     "deadline": "2026-12-18",
-    "deadline_days": 11,
+    "deadline_days": 10,
     "value_usd": null,
     "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Northern Uganda Social Action Fund IV Project. Country: Uganda. Reference: UG-OPM-560617-CS-CQS.",
     "fit_per_area": {
@@ -409,18 +485,56 @@
       "wb_project_id": "P179904",
       "wb_reference": "UG-OPM-560617-CS-CQS"
     },
-    "fetched_at": "2026-12-07T18:30:32.364547+00:00"
+    "fetched_at": "2026-12-08T17:42:03.759518+00:00"
   },
   {
-    "id": "ff9bfc0803cd",
-    "source": "TED",
-    "title": "Germany – Medical equipments, pharmaceuticals and personal care products – Interventionelle Kardiologie 2026",
-    "url": "https://ted.europa.eu/en/notice/692933-2026",
-    "country": "DE",
-    "deadline": null,
-    "deadline_days": null,
+    "id": "ee3b907d3264",
+    "source": "World Bank",
+    "title": "Administrative Assistant",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486075",
+    "country": "SU",
+    "deadline": "2027-01-08",
+    "deadline_days": 31,
     "value_usd": null,
-    "description": "Teilnehmende Gesundheitseinrichtungen der EKK plus GmbH und der AGKAMED GmbH. Diagnostikkatheter",
+    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Suriname Preparedness and Enhancing Resilient Communities Project. Country: Suriname. Reference: MPWSP\\WB\\SUPER\\C3-CS-006.",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 2,
+      "mel": 0
+    },
+    "fit_total": 2,
+    "fit_top_area": "procurement",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "wb_notice_type": "Request for Expression of Interest",
+      "wb_project_id": "P504548",
+      "wb_reference": "MPWSP\\WB\\SUPER\\C3-CS-006"
+    },
+    "fetched_at": "2026-12-08T17:42:03.758110+00:00"
+  },
+  {
+    "id": "ef37cde547d2",
+    "source": "TED",
+    "title": "Germany – Health services – Open-House-Verfahren \"Workshop/Seminar/Schulung\"",
+    "url": "https://ted.europa.eu/en/notice/700356-2026",
+    "country": "DE",
+    "deadline": "2030-08-15",
+    "deadline_days": 1346,
+    "value_usd": null,
+    "description": "AOK PLUS - Die Gesundheitskasse für Sachsen und Thüringen. Gegenstand dieser Veröffentlichung ist der Abschluss von nicht-exklusiven Kooperationsvereinbarungen zur Umsetzung von Workshop Seminar Schulung im Rahmen der Betrieblichen Gesundheitsförderung bei Firmenkunden der AOK PLUS - Die Gesundheitskasse für Sachsen und Thüringen. Die AOK PLUS sucht qualifizierte Kooperationspartner zur Durchführung von Workshops, Seminaren und Schulungen im Rahmen der betrieblichen Gesundheitsförderung in Unternehmen in Sachsen und Thüringen. Die AOK PLUS unterstützt gesundheitsförderliche Aktivitäten in Unternehmen mit verhaltens- und verhältnispräventiven Interventionen. Damit soll das individuelle Verhalten der Mitarbeitenden (Verhaltensprävention) als auch die Arbeitsbedingungen und das betriebliche Umfeld (Verhältnisprävention) gezielt verbessert und langfristig die Gesundheit aller Beschäftigten gefördert werden. Die AOK PLUS kommt damit ihrem gesetzlichen Auftrag nach. Die Leistungen erfolgen auf Grundlage der §§ 20a und 20b SGB V und richten sich an alle Beschäftigten eines Unternehmens, welches durch die AOK PLUS betreut wird. Die AOK PLUS kann die Interventionen der betrieblichen Gesundheitsförderung (BGF) durch in ihrem Auftrag tätige externe Kooperationspartner durchführen lassen. Der Kooperationspartner setzt dies bedarfsorientiert um und hält Workshops, Seminare, Schulungen nach näherer Maßgabe der Leistungsbeschreibung (Anlage 1 des Teilnahmeantrages). Der Vertragsschluss erfo",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
@@ -443,9 +557,9 @@
       "eligibility": ""
     },
     "raw": {
-      "ted_publication_number": "692933-2026"
+      "ted_publication_number": "700356-2026"
     },
-    "fetched_at": "2026-12-07T18:30:32.353928+00:00"
+    "fetched_at": "2026-12-08T17:42:03.755844+00:00"
   },
   {
     "id": "45d415eac8a1",
@@ -483,7 +597,7 @@
       "published": "2026-11-27T17:41:30+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.369252+00:00"
+    "fetched_at": "2026-12-08T17:42:03.761850+00:00"
   },
   {
     "id": "fcf26f07c63e",
@@ -521,7 +635,7 @@
       "published": "2026-09-21T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.369695+00:00"
+    "fetched_at": "2026-12-08T17:42:03.762493+00:00"
   },
   {
     "id": "cfde41930592",
@@ -559,7 +673,7 @@
       "published": "2026-11-22T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.370775+00:00"
+    "fetched_at": "2026-12-08T17:42:03.763347+00:00"
   },
   {
     "id": "7f1cd4c71e19",
@@ -597,7 +711,7 @@
       "published": "2026-09-30T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-07T18:30:32.371241+00:00"
+    "fetched_at": "2026-12-08T17:42:03.763728+00:00"
   },
   {
     "id": "d2b9d4f66c45",
@@ -635,6 +749,6 @@
       "published": "2026-08-01T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-07T18:30:32.371995+00:00"
+    "fetched_at": "2026-12-08T17:42:03.764325+00:00"
   }
 ]
