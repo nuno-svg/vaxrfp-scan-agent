@@ -35,7 +35,7 @@
       "published": "2026-11-25T20:08:53+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.487344+00:00"
+    "fetched_at": "2026-12-11T22:54:44.310134+00:00"
   },
   {
     "id": "d50e791d4503",
@@ -73,7 +73,7 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.487615+00:00"
+    "fetched_at": "2026-12-11T22:54:44.310633+00:00"
   },
   {
     "id": "0c51643e2eff",
@@ -111,45 +111,7 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.487802+00:00"
-  },
-  {
-    "id": "d31f11d286cb",
-    "source": "Signal:Biovac",
-    "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from EU loan - thesamaja.com",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0xoYzBkN0tHTnZMMTJXTFFHaUh1RVZWckF1UW1sYllGM05JcDNPREJDc3F1eTd5eUhuYXFHZXprNDJKalZoSDJ0TTVZcmcyV1JTS3ExaFJ2US1OX1hJWFZXLUlhYUVSM1F3dGg3OU5ZZTZ6M3RQbDFYLWdxVC1jRmZ3bExITlU0RDFvY0txcndWeUZORUYwMzd3bEg4NVppTUtwNVNUa1RaSFdHR19NcXZ1SDlnNDRGZFV3Z2FNY1gyUzhqbHpGa2dQdTltVURX?oc=5",
-    "country": "ZA",
-    "deadline": null,
-    "deadline_days": null,
-    "value_usd": null,
-    "description": "South Africa's Biovac aims to dramatically increase vaccine production with help from EU loan &nbsp;&nbsp; thesamaja.com",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 4,
-      "regulatory": 3,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 5,
-    "fit_top_area": "manufacturing",
-    "breadth_bonus": 1,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "manufacturer": "Biovac",
-      "published": "2026-11-25T08:00:00+00:00",
-      "signal_type": "manufacturer"
-    },
-    "fetched_at": "2026-12-10T21:59:06.487892+00:00"
+    "fetched_at": "2026-12-11T22:54:44.312576+00:00"
   },
   {
     "id": "8cdf3c620e08",
@@ -187,7 +149,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.487434+00:00"
+    "fetched_at": "2026-12-11T22:54:44.310302+00:00"
   },
   {
     "id": "a8937d32ea5d",
@@ -225,7 +187,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.487707+00:00"
+    "fetched_at": "2026-12-11T22:54:44.312748+00:00"
   },
   {
     "id": "3c1e4e10bd09",
@@ -263,7 +225,7 @@
       "published": "2026-11-25T23:03:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.488303+00:00"
+    "fetched_at": "2026-12-11T22:54:44.313458+00:00"
   },
   {
     "id": "f91379b1877d",
@@ -301,7 +263,7 @@
       "published": "2026-12-03T08:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-10T21:59:06.489851+00:00"
+    "fetched_at": "2026-12-11T22:54:44.316433+00:00"
   },
   {
     "id": "7957d095f782",
@@ -339,7 +301,83 @@
       "published": "2026-07-24T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-10T21:59:06.489977+00:00"
+    "fetched_at": "2026-12-11T22:54:44.316652+00:00"
+  },
+  {
+    "id": "2f3cc9a68d76",
+    "source": "Signal:AVMA",
+    "title": "AfDB provides $15m to Biovac for new multi-vaccine production facility - Engineering News",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbGZoSkpHcmdId25acy10dllMN0pZclA1VFJoQWpYTFNBOGZMVDJnS0k4WnA4NWtZMW1CLXVwNF9zNTEyS0Vtb3hEUGFjWExDX284NUh4Sno4VGkySi1ZR291RDVxX0Q0cUY0UDJlRWFkRWc2SzZHWXZPZUE4dEpHdkVQWlBFM21icGpkd184MGUzTWlPb2thOGQ1cEtQVjMxLUg2YWhTOEdOV3ZFZWNaY0hnemRRNTl1SmV5U3JWWQ?oc=5",
+    "country": null,
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "AfDB provides $15m to Biovac for new multi-vaccine production facility &nbsp;&nbsp; Engineering News",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 4,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 4,
+    "fit_top_area": "manufacturing",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "donor": "AVMA",
+      "published": "2026-07-27T07:00:00+00:00",
+      "signal_type": "donor"
+    },
+    "fetched_at": "2026-12-11T22:54:44.317269+00:00"
+  },
+  {
+    "id": "9654f8b6d40e",
+    "source": "World Bank",
+    "title": "RECRUTEMENT D’UN CONSULTANT POUR L’ASSISTANCE TECHNIQUE A LA PROGRAMMATION, A L’HARMONISATION, A LA PREPARATION, AU CONTROLE QUALITE ET AU SUIVI DES ETUDES DU PASLT EN LIEN AVEC LE PMUD",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486692",
+    "country": "TO",
+    "deadline": "2026-12-29",
+    "deadline_days": 18,
+    "value_usd": null,
+    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Togo Transport Connectivity and Logistics Improvement Program. Country: Togo. Reference: TG-UAP-PASLT-584439-CS-INDV.",
+    "fit_per_area": {
+      "cold_chain": 3,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 2,
+      "mel": 0
+    },
+    "fit_total": 3,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "wb_notice_type": "Request for Expression of Interest",
+      "wb_project_id": "P508939",
+      "wb_reference": "TG-UAP-PASLT-584439-CS-INDV"
+    },
+    "fetched_at": "2026-12-11T22:54:44.308721+00:00"
   },
   {
     "id": "c0b78a3adf25",
@@ -348,7 +386,7 @@
     "url": "https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI",
     "country": "_LMIC",
     "deadline": "2027-03-01",
-    "deadline_days": 81,
+    "deadline_days": 80,
     "value_usd": null,
     "description": "Learn more about our work and how we help accelerate the global health response. Explore how our investments are shaping disease responses. Financial grants to accelerate innovation in global health. Learn more about the difference our work makes in the lives of people in low- and middle-income countries. External evaluations provide independent assessments of our work. Explore the technologies and interventions we're working on. Explore how innovation and partnerships have transformed access to quality health products – and the work that lies ahead. See where our work is being mentioned in the media world. Resources for journalists and media representatives. Explore upcoming speaking engagements and events. How pooled testing could help expand access to tuberculosis (TB) testing MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Call for expressions of interest (EOI) – Stage 2: Expanding access to quality-assured caffeine citrate for the management of apnea of prematurity MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration When extreme heat becomes a pregnancy risk A small device could transform access to testing for multiple diseases A smart investment: The econom",
     "fit_per_area": {
@@ -373,170 +411,54 @@
       "eligibility": ""
     },
     "raw": {},
-    "fetched_at": "2026-12-10T21:59:06.477595+00:00"
+    "fetched_at": "2026-12-11T22:54:44.297799+00:00"
   },
   {
-    "id": "98598f9d89c9",
-    "source": "World Bank",
-    "title": "Consultancy Services for Preparation of Regional Development Plans for the Northern and Eastern Provinces.",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482290",
-    "country": "SR",
-    "deadline": "2026-12-21",
-    "deadline_days": 11,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Sri Lanka Regional Empowerment through Vibrant, Inclusive, and Viable Economies. Country: Sri Lanka. Reference: LK-REVIVE-PMU-573669-CS-QCBS.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P511605",
-      "wb_reference": "LK-REVIVE-PMU-573669-CS-QCBS"
-    },
-    "fetched_at": "2026-12-10T21:59:06.485827+00:00"
-  },
-  {
-    "id": "2f6b607f4faa",
-    "source": "World Bank",
-    "title": "Recrutement d'un consultant individuel Ingénieur Responsable du Secteur Hydraulique du PDI-3",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486383",
-    "country": "CO",
-    "deadline": "2026-12-21",
-    "deadline_days": 11,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Inga 3  Development Program. Country: Congo, Democratic Republic of. Reference: ZR-ADEPI-533938-CS-INDV.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P506438",
-      "wb_reference": "ZR-ADEPI-533938-CS-INDV"
-    },
-    "fetched_at": "2026-12-10T21:59:06.486976+00:00"
-  },
-  {
-    "id": "ba48985807e3",
-    "source": "World Bank",
-    "title": "Mykolaiv City: Clusters ML-05, ML-09 and ML-19. Preparing technical assessments and design documentation for the capital repairs of the cluster of Multi-Family Buildings",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486223",
-    "country": "UK",
-    "deadline": "2026-12-22",
-    "deadline_days": 12,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Housing Repair for People's Empowerment Project  (HOPE). Country: Ukraine. Reference: HOPE-C2.1-ML-CQS-05.1.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P181200",
-      "wb_reference": "HOPE-C2.1-ML-CQS-05.1"
-    },
-    "fetched_at": "2026-12-10T21:59:06.486847+00:00"
-  },
-  {
-    "id": "faa671a5d055",
-    "source": "World Bank",
-    "title": "CONSULTANCY SERVICES FOR THE REVIEW AND UPDATE OF THE FEASIBILITY STUDY, PHASE 1 (EXISTING) DETAILED ENGINEERING DESIGN AND CONSTRUCTION SUPERVISION, PREPARATION OF PHASE II EXPANSION)  AND UPDATE OF THE BALANGA IRRIGATION SCHEME.",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485313",
-    "country": "NI",
-    "deadline": "2026-12-23",
-    "deadline_days": 13,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Sustainable Power and Irrigation for Nigeria Project. Country: Nigeria. Reference: NG-GOMBE SPIN-583086-CS-QCBS.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P179684",
-      "wb_reference": "NG-GOMBE SPIN-583086-CS-QCBS"
-    },
-    "fetched_at": "2026-12-10T21:59:06.486738+00:00"
-  },
-  {
-    "id": "f3b20a9b65cb",
+    "id": "0260471b191e",
     "source": "TED",
-    "title": "Norway – Graphic design services – Procurement of a framework agreement for graphic services",
-    "url": "https://ted.europa.eu/en/notice/702998-2026",
-    "country": "NO",
+    "title": "Belgium – Business and management consultancy services – Facility supporting Interreg NEXT programmes(2021-2027)and preparatory activities for the next MFF programming period on the EU’s ext. eastern and southern borders, in the framework of the ERDF,NDICI and CF for the use of TA. 2026CE160AT059",
+    "url": "https://ted.europa.eu/en/notice/706661-2026",
+    "country": "AN",
     "deadline": null,
     "deadline_days": null,
     "value_usd": null,
-    "description": "Statens Kartverk. The Communication Department in Kartverket is responsible for internal and external communication, including press and media work, websites, social media, public relations, profiling, graphical profile etc. We would like to enter into an agreement with an external cooperation partner who can assist with solving communication needs within different disciplines, where the Norwegian Mapping Authority does not have sufficient or lack of competence. The contracting authority has a continual need for graphical services and products/visual advice for printed matter, such as status and annual reports and profiling material. Other assignments can be added, for example, animations, video, illustrations/infographics, further development of Office templates and production of presentations. We would like creative consultancy and design when preparing products. The tenderer shall also be involved in ensuring universal design requirements in the entity ́s communication. The assignment is primarily for ongoing services and minor assignments. There can be a need for support within the following areas: (The list is not exhaustive). ·         graphical and visual consulting ·         graphical elements such as icons, infographics and illustrations for e.g. scientific reports/articles. ·         graphical materials such as printed matter, reports, advertisements, banners on the web, profiling articles, posters/flyers. ·         make movies including: * Photo and video productio",
+    "description": "European Commission, REGIO - Regional and Urban Policy. The fee-based service contract covers the provision of technical assistance and support services to the European Commission for the ensuring of the effective implementation, monitoring and management of cross-border and trans-national cooperation programmes and preparatory activities for the next MFF programming period. The contractor will deliver expertise in programme management, monitoring, evaluation, and stakeholder coordination. Services include analytical support, drafting reports and studies, organising workshops and events, and maintaining knowledge-sharing platforms. The contractor will also support project selection, assessment processes, and capacity-building activities for programme beneficiaries. All services must align with EU regulations and the strategic objectives of the programmes. The nature of the work is demand-driven, varying according to programme priorities and emerging needs. Quantities of services will be defined through specific assignments, including expert days, operational support, and deliverables. The overall aim is to ensure efficient, transparent, and high-quality programme implementation. The contract contributes to policy learning, knowledge exchange, and enhanced cooperation among participating regions. By providing flexible and specialised support, the contractor enables the programmes to meet their objectives. (2026CE160AT059)",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 2,
+      "mel": 3
+    },
+    "fit_total": 3,
+    "fit_top_area": "mel",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "ted_publication_number": "706661-2026"
+    },
+    "fetched_at": "2026-12-11T22:54:44.303810+00:00"
+  },
+  {
+    "id": "6bc5a41b7c8c",
+    "source": "TED",
+    "title": "France – Research and development services and related consultancy services – Projet aRTwin Plateforme de jumeaux numériques hybrides (biophysique et IA multimodale) pour la radiothérapie et l'hadronthérapie",
+    "url": "https://ted.europa.eu/en/notice/705362-2026",
+    "country": "FR",
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "CENTRE FRANCOIS BACLESSE. Constitution de la base de données multimodale du projet (données cliniques, imagerie, dosimétrie, données biologiques et précliniques), développement et validation de modèles biophysiques et radiobiologiques (hypoxie, radiorésistance), de modèles d'intelligence artificielle multimodale et de modèles hybrides, et production de jumeaux numériques simulés couplés par scripting au logiciel de planification RayStation (licence mise à disposition par le Centre), pour la radiothérapie et l'hadronthérapie. Prestation exécutée en régie, à temps plein, avec une présence dans les locaux du Centre d'au moins 80 % du temps ; traitement des données exclusivement sur site. Prix unitaires (BPU-DQE). Montant estimatif : 437 500 euros HT, hors prestations similaires (218 750 euros HT)",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
@@ -559,9 +481,85 @@
       "eligibility": ""
     },
     "raw": {
-      "ted_publication_number": "702998-2026"
+      "ted_publication_number": "705362-2026"
     },
-    "fetched_at": "2026-12-10T21:59:06.481866+00:00"
+    "fetched_at": "2026-12-11T22:54:44.300091+00:00"
+  },
+  {
+    "id": "1f984f4fa94c",
+    "source": "World Bank",
+    "title": "Environmental and Social Due Diligence and ESF Instruments for the Bitola CHP Plant and District Heating Network Expansion",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00458565",
+    "country": "NO",
+    "deadline": "2026-12-17",
+    "deadline_days": 6,
+    "value_usd": null,
+    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Preparation for Bitola Gas-Fired Combined Heat and Power (CHP) Plant and District Heating (DH). Country: North Macedonia. Reference: MK-ESM-563436-CS-QCBS.",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 0,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": true,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "wb_notice_type": "Request for Expression of Interest",
+      "wb_project_id": "P516200",
+      "wb_reference": "MK-ESM-563436-CS-QCBS"
+    },
+    "fetched_at": "2026-12-11T22:54:44.309035+00:00"
+  },
+  {
+    "id": "8c2bee569ad2",
+    "source": "World Bank",
+    "title": "Framework Agreement for Technical Assistance for Preparation of Technical Materials (MATEK) and Draft of Regional Head Regulation (RANPERKADA) for Detailed Spatial Plan (RDTR) - Mainstreamed Climate Resilience Fiscal Year 2027-2029",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484509",
+    "country": "IN",
+    "deadline": "2026-12-29",
+    "deadline_days": 18,
+    "value_usd": null,
+    "description": "Request for Expression of Interest. Least Cost Selection. Project: Integrated Land Administration and Spatial Planning Project. Country: Indonesia. Reference: ID-ATR-BPN-573219-CS-QBS.",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 0,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "wb_notice_type": "Request for Expression of Interest",
+      "wb_project_id": "P180860",
+      "wb_reference": "ID-ATR-BPN-573219-CS-QBS"
+    },
+    "fetched_at": "2026-12-11T22:54:44.307744+00:00"
   },
   {
     "id": "6ac325f0a25a",
@@ -570,7 +568,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486496",
     "country": "CA",
     "deadline": "2026-12-31",
-    "deadline_days": 21,
+    "deadline_days": 20,
     "value_usd": null,
     "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Cambodia Water Security Improvement Project. Country: Cambodia. Reference: MOWRAM-CS-006.",
     "fit_per_area": {
@@ -599,49 +597,13 @@
       "wb_project_id": "P176615",
       "wb_reference": "MOWRAM-CS-006"
     },
-    "fetched_at": "2026-12-10T21:59:06.485913+00:00"
+    "fetched_at": "2026-12-11T22:54:44.309430+00:00"
   },
   {
-    "id": "ef37cde547d2",
-    "source": "TED",
-    "title": "Germany – Health services – Open-House-Verfahren \"Workshop/Seminar/Schulung\"",
-    "url": "https://ted.europa.eu/en/notice/700356-2026",
-    "country": "DE",
-    "deadline": "2030-08-15",
-    "deadline_days": 1344,
-    "value_usd": null,
-    "description": "AOK PLUS - Die Gesundheitskasse für Sachsen und Thüringen. Gegenstand dieser Veröffentlichung ist der Abschluss von nicht-exklusiven Kooperationsvereinbarungen zur Umsetzung von Workshop Seminar Schulung im Rahmen der Betrieblichen Gesundheitsförderung bei Firmenkunden der AOK PLUS - Die Gesundheitskasse für Sachsen und Thüringen. Die AOK PLUS sucht qualifizierte Kooperationspartner zur Durchführung von Workshops, Seminaren und Schulungen im Rahmen der betrieblichen Gesundheitsförderung in Unternehmen in Sachsen und Thüringen. Die AOK PLUS unterstützt gesundheitsförderliche Aktivitäten in Unternehmen mit verhaltens- und verhältnispräventiven Interventionen. Damit soll das individuelle Verhalten der Mitarbeitenden (Verhaltensprävention) als auch die Arbeitsbedingungen und das betriebliche Umfeld (Verhältnisprävention) gezielt verbessert und langfristig die Gesundheit aller Beschäftigten gefördert werden. Die AOK PLUS kommt damit ihrem gesetzlichen Auftrag nach. Die Leistungen erfolgen auf Grundlage der §§ 20a und 20b SGB V und richten sich an alle Beschäftigten eines Unternehmens, welches durch die AOK PLUS betreut wird. Die AOK PLUS kann die Interventionen der betrieblichen Gesundheitsförderung (BGF) durch in ihrem Auftrag tätige externe Kooperationspartner durchführen lassen. Der Kooperationspartner setzt dies bedarfsorientiert um und hält Workshops, Seminare, Schulungen nach näherer Maßgabe der Leistungsbeschreibung (Anlage 1 des Teilnahmeantrages). Der Vertragsschluss erfo",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 0,
-    "fit_top_area": "cold_chain",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "ted_publication_number": "700356-2026"
-    },
-    "fetched_at": "2026-12-10T21:59:06.477990+00:00"
-  },
-  {
-    "id": "a517046f7d84",
+    "id": "2024f0db7b57",
     "source": "TED",
     "title": "Germany – Company health services – Betriebsärztlicher Dienst, Psychologische Beratung, Beratungshotline",
-    "url": "https://ted.europa.eu/en/notice/702055-2026",
+    "url": "https://ted.europa.eu/en/notice/706630-2026",
     "country": "DE",
     "deadline": null,
     "deadline_days": null,
@@ -669,47 +631,9 @@
       "eligibility": ""
     },
     "raw": {
-      "ted_publication_number": "702055-2026"
+      "ted_publication_number": "706630-2026"
     },
-    "fetched_at": "2026-12-10T21:59:06.480153+00:00"
-  },
-  {
-    "id": "3934ce1ad0eb",
-    "source": "Signal:Biovac",
-    "title": "Inside a Cape Town company’s bid to make SA’s first commercial vaccine from scratch - Spotlight",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXZhbURXanRQMUdQR1NZZDh4WV9ZV2hXeTB2dVBueFczdHdMcm42SFN3WU84dUVRZTkyaUFCazNBUmJvQlF5cElIcDZpWDIwU01KTWU4Mm93SmFrRmduSEQwYXZlWU52YmxYN0pNTGFLYkNZcWVtWGE5X3VWWHBJVTVhbXJRZ2ZkN25pTjN0THg1cFBrZGs4cXEyMFE0ZnRXWi1XY2w2bUo2ZHJsYjZZT2FValA2eUhMWF94dGhuVUNaQQ?oc=5",
-    "country": null,
-    "deadline": null,
-    "deadline_days": null,
-    "value_usd": null,
-    "description": "Inside a Cape Town company’s bid to make SA’s first commercial vaccine from scratch &nbsp;&nbsp; Spotlight",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 0,
-    "fit_top_area": "cold_chain",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "manufacturer": "Biovac",
-      "published": "2026-12-10T08:45:34+00:00",
-      "signal_type": "manufacturer"
-    },
-    "fetched_at": "2026-12-10T21:59:06.487242+00:00"
+    "fetched_at": "2026-12-11T22:54:44.303548+00:00"
   },
   {
     "id": "8949697b96e7",
@@ -747,7 +671,45 @@
       "published": "2026-11-25T20:44:14+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.487518+00:00"
+    "fetched_at": "2026-12-11T22:54:44.310454+00:00"
+  },
+  {
+    "id": "3934ce1ad0eb",
+    "source": "Signal:Biovac",
+    "title": "Inside a Cape Town company’s bid to make SA’s first commercial vaccine from scratch - Spotlight",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXZhbURXanRQMUdQR1NZZDh4WV9ZV2hXeTB2dVBueFczdHdMcm42SFN3WU84dUVRZTkyaUFCazNBUmJvQlF5cElIcDZpWDIwU01KTWU4Mm93SmFrRmduSEQwYXZlWU52YmxYN0pNTGFLYkNZcWVtWGE5X3VWWHBJVTVhbXJRZ2ZkN25pTjN0THg1cFBrZGs4cXEyMFE0ZnRXWi1XY2w2bUo2ZHJsYjZZT2FValA2eUhMWF94dGhuVUNaQQ?oc=5",
+    "country": null,
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "Inside a Cape Town company’s bid to make SA’s first commercial vaccine from scratch &nbsp;&nbsp; Spotlight",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 0,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "manufacturer": "Biovac",
+      "published": "2026-12-10T08:45:34+00:00",
+      "signal_type": "manufacturer"
+    },
+    "fetched_at": "2026-12-11T22:54:44.312405+00:00"
   },
   {
     "id": "45d415eac8a1",
@@ -785,45 +747,7 @@
       "published": "2026-11-27T17:41:30+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.488115+00:00"
-  },
-  {
-    "id": "cfde41930592",
-    "source": "Signal:Aspen Pharmacare",
-    "title": "Woman sues health minister and Aspen, alleging Covid vaccine gave her autoimmune disease - News24",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODh0X1ZPaUpzWGkwbmhFeXZEZ1RwajBqaUs1cnhnMllQUjh4ejhRRWd0WkZETGhJN09IQno2NC1Gejd3MXJHTE0yckp6bDJVRXZOMngwUDluUGJQcmYwTVhFM0p3Wm02eW12d0lJdjhiTl9kVU5WX29oTlNEV1I2UTRqMFVKcVp6alVBWXJwa3pGeEk3X3RfTHdmZWNPckh3d0tlOVozallGWnlxeDFjdUtSMVhkQkZDQ1F6U2J2cmNjTmd6eFllLWxwbjMxQmppQklWTy1vQkVQQ2ROanZ5LVh3?oc=5",
-    "country": null,
-    "deadline": null,
-    "deadline_days": null,
-    "value_usd": null,
-    "description": "Woman sues health minister and Aspen, alleging Covid vaccine gave her autoimmune disease &nbsp;&nbsp; News24",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 0,
-    "fit_top_area": "cold_chain",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "manufacturer": "Aspen Pharmacare",
-      "published": "2026-11-22T08:00:00+00:00",
-      "signal_type": "manufacturer"
-    },
-    "fetched_at": "2026-12-10T21:59:06.488609+00:00"
+    "fetched_at": "2026-12-11T22:54:44.313126+00:00"
   },
   {
     "id": "fcf26f07c63e",
@@ -861,7 +785,45 @@
       "published": "2026-09-21T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.489027+00:00"
+    "fetched_at": "2026-12-11T22:54:44.314275+00:00"
+  },
+  {
+    "id": "cfde41930592",
+    "source": "Signal:Aspen Pharmacare",
+    "title": "Woman sues health minister and Aspen, alleging Covid vaccine gave her autoimmune disease - News24",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODh0X1ZPaUpzWGkwbmhFeXZEZ1RwajBqaUs1cnhnMllQUjh4ejhRRWd0WkZETGhJN09IQno2NC1Gejd3MXJHTE0yckp6bDJVRXZOMngwUDluUGJQcmYwTVhFM0p3Wm02eW12d0lJdjhiTl9kVU5WX29oTlNEV1I2UTRqMFVKcVp6alVBWXJwa3pGeEk3X3RfTHdmZWNPckh3d0tlOVozallGWnlxeDFjdUtSMVhkQkZDQ1F6U2J2cmNjTmd6eFllLWxwbjMxQmppQklWTy1vQkVQQ2ROanZ5LVh3?oc=5",
+    "country": null,
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "Woman sues health minister and Aspen, alleging Covid vaccine gave her autoimmune disease &nbsp;&nbsp; News24",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 0,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "manufacturer": "Aspen Pharmacare",
+      "published": "2026-11-22T08:00:00+00:00",
+      "signal_type": "manufacturer"
+    },
+    "fetched_at": "2026-12-11T22:54:44.314972+00:00"
   },
   {
     "id": "7f1cd4c71e19",
@@ -899,7 +861,45 @@
       "published": "2026-09-30T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-10T21:59:06.489489+00:00"
+    "fetched_at": "2026-12-11T22:54:44.315449+00:00"
+  },
+  {
+    "id": "178c78989adf",
+    "source": "Signal:Institut Pasteur Dakar",
+    "title": "Gavi Restores Malaria Vaccine Funding With $214M Grant - Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX0lOZWRseXF3YmZtWHlKdHN5LTVjTUhOaG0tOW1wZFFyOTRTSGV3SGV4OUJkVk5MdWZZakRXSXNMQ19YS0VQM2JDUk93Z0ZJYTBOMGZMcEctSXZLY3BIT1M4VDJ2MEpDUWJJekFtUmlxa3B6UndKZXN0d3NyM0lqWU44MlY0YnJYZjJDWVNUX2w?oc=5",
+    "country": null,
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "Gavi Restores Malaria Vaccine Funding With $214M Grant &nbsp;&nbsp; Wisevoter",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 0,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "manufacturer": "Institut Pasteur Dakar",
+      "published": "2026-11-27T08:00:00+00:00",
+      "signal_type": "manufacturer"
+    },
+    "fetched_at": "2026-12-11T22:54:44.315796+00:00"
   },
   {
     "id": "d2b9d4f66c45",
@@ -937,6 +937,6 @@
       "published": "2026-08-01T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-10T21:59:06.490120+00:00"
+    "fetched_at": "2026-12-11T22:54:44.316901+00:00"
   }
 ]
