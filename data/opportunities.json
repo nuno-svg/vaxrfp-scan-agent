@@ -1,14 +1,14 @@
 [
   {
-    "id": "0b76a75c1f56",
+    "id": "5f4388164b21",
     "source": "Signal:Biovac",
-    "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan - AP News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVMVmtPLUZMZVd2QUFrRjNGM0c5MVRrSDJWcFlLekh2R0VjdEFRNnE1bTZFTFVIc1lDUkItWTY2dkZyckJiVDE1THJSYnBOR2xXUGFabGRMMDhKZVVGTm1tQTIwRHpJWjY5VEdiX01NVTJIT1RBWHh5cTB3YWhXMW1iMVBFQ1M2TDk3VXB4cThUN09wb1IycUN0Yw?oc=5",
+    "title": "South Africa’s Biovac aims to dramatically increase vaccine production with help from an EU loan - KRON4",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEd6WUh4bzBwbF9GdXpFeXhRRGlyNnpoa2lPX3pXTFJEWlF6SmZFMnBIV01wUmFPZHdyOV9LMzBPOGExMHU0ZVF5VEEwRThPMUtBSmE3S1VmRHltc2NBcG5zZTVjNEFjaEFZYzdER3BlRWVJNlJEYkkwZFNqQXJYeHdldjNoWWFIZW1kc2dSSWZ6MmVnSmZXSUprYmc5dkZtVTZEQXQ4Tm1sM2dhRHd3b0VXblZKX3hJMkYzQlRrN2JEaGNhSkVJSko0SERBaXBsVWs2bNIB2gFBVV95cUxNWVVFY3gyd0QtaUl1M3FqQUlrYnpxNTZPNTczRUR6LVJQN0dXNGpnckxydjEzS1FVb3p6Nnd5U0RvREJWWktOeS1mSlpzOTZKRlVhbFI2OTBsSVJWQ3FsaXluTFlTV205RWxNb1RTa0k0R0M3QUxEdXA1NVh5U1UzZ3RqQzhIelpuQXJEc08zSXdxZ1d0N2hGcTE3RUg4OFQ0eGh2Ml9pdHBvMGJpd0d0cnQ3d3Jmams2OHNyR3dGUG5Eb1RxWFJhX1JRcXZ4Qk1XM2RIVkI4TUhuUQ?oc=5",
     "country": "ZA",
     "deadline": null,
     "deadline_days": null,
     "value_usd": null,
-    "description": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan &nbsp;&nbsp; AP News",
+    "description": "South Africa’s Biovac aims to dramatically increase vaccine production with help from an EU loan &nbsp;&nbsp; KRON4",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 4,
@@ -32,10 +32,10 @@
     },
     "raw": {
       "manufacturer": "Biovac",
-      "published": "2026-11-25T08:00:00+00:00",
+      "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.004951+00:00"
+    "fetched_at": "2026-12-16T16:43:44.613401+00:00"
   },
   {
     "id": "d50e791d4503",
@@ -73,7 +73,7 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.005168+00:00"
+    "fetched_at": "2026-12-16T16:43:44.613770+00:00"
   },
   {
     "id": "0c51643e2eff",
@@ -108,48 +108,10 @@
     },
     "raw": {
       "manufacturer": "Biovac",
-      "published": "2026-11-25T19:58:20+00:00",
+      "published": "2026-11-25T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.006218+00:00"
-  },
-  {
-    "id": "c2d452f67b37",
-    "source": "World Bank",
-    "title": "Preparation of Environmental and Social Impact Assessment (ESIA) in Togo",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487193",
-    "country": "WE",
-    "deadline": "2027-01-29",
-    "deadline_days": 44,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Regional Electricity Access and BEST Project. Country: Western and Central Africa. Reference: NG-ECOWAS-DEM-583676-CS-CQS.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 4
-    },
-    "fit_total": 4,
-    "fit_top_area": "mel",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P167569",
-      "wb_reference": "NG-ECOWAS-DEM-583676-CS-CQS"
-    },
-    "fetched_at": "2026-12-16T01:56:19.004232+00:00"
+    "fetched_at": "2026-12-16T16:43:44.613899+00:00"
   },
   {
     "id": "8cdf3c620e08",
@@ -187,7 +149,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.005053+00:00"
+    "fetched_at": "2026-12-16T16:43:44.613525+00:00"
   },
   {
     "id": "a8937d32ea5d",
@@ -225,7 +187,45 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.006318+00:00"
+    "fetched_at": "2026-12-16T16:43:44.614017+00:00"
+  },
+  {
+    "id": "b40a9a86da17",
+    "source": "Signal:Biovac",
+    "title": "Vaccine Manufacturing in Africa Gets $108M Boost in Cape Town - The Borgen Project",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFTnl6V1lSYjBxckpHRWlmZkUyR3hsZkFabzR3STNzc2ZyS0hIQzZOQkdsMEpWb2sxVjRxX3phQmNmb2dlb3Nnc0lKS0JzSWVNakRLVzlRckRnU1hOOW1hR0c2X3RXZjVXM2hjTQ?oc=5",
+    "country": null,
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "Vaccine Manufacturing in Africa Gets $108M Boost in Cape Town &nbsp;&nbsp; The Borgen Project",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 4,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 4,
+    "fit_top_area": "manufacturing",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "manufacturer": "Biovac",
+      "published": "2026-11-28T08:00:00+00:00",
+      "signal_type": "manufacturer"
+    },
+    "fetched_at": "2026-12-16T16:43:44.615399+00:00"
   },
   {
     "id": "3c1e4e10bd09",
@@ -263,7 +263,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.006749+00:00"
+    "fetched_at": "2026-12-16T16:43:44.615954+00:00"
   },
   {
     "id": "7957d095f782",
@@ -301,7 +301,7 @@
       "published": "2026-07-24T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T01:56:19.008618+00:00"
+    "fetched_at": "2026-12-16T16:43:44.618249+00:00"
   },
   {
     "id": "2f3cc9a68d76",
@@ -339,7 +339,7 @@
       "published": "2026-07-27T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T01:56:19.009227+00:00"
+    "fetched_at": "2026-12-16T16:43:44.618995+00:00"
   },
   {
     "id": "c0b78a3adf25",
@@ -373,18 +373,18 @@
       "eligibility": ""
     },
     "raw": {},
-    "fetched_at": "2026-12-16T01:56:18.997703+00:00"
+    "fetched_at": "2026-12-16T16:43:44.604418+00:00"
   },
   {
-    "id": "99a7256ea6e7",
+    "id": "0b3059af5ebc",
     "source": "World Bank",
-    "title": "Consulting Services for the Preparation of a Vulnerable and Marginalized Groups Plan (VMGP) for DRDIP II Project",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487270",
-    "country": "UG",
-    "deadline": "2026-12-18",
-    "deadline_days": 2,
+    "title": "Review of Construction Drawings for Renovation of One Health International Research Institute Platform and Upgrading of Key Laboratories.（3.3.1）",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487530",
+    "country": "CH",
+    "deadline": "2026-12-16",
+    "deadline_days": 0,
     "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Uganda Development Response to Displacement Impacts Project Phase II. Country: Uganda. Reference: UG-OPM-584110-CS-CQS.",
+    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: China Emerging Infectious Diseases Prevention, Preparedness and Response Project. Country: China. Reference: HN-FC-96.",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
@@ -408,21 +408,21 @@
     },
     "raw": {
       "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P510476",
-      "wb_reference": "UG-OPM-584110-CS-CQS"
+      "wb_project_id": "P173746",
+      "wb_reference": "HN-FC-96"
     },
-    "fetched_at": "2026-12-16T01:56:19.003746+00:00"
+    "fetched_at": "2026-12-16T16:43:44.611161+00:00"
   },
   {
-    "id": "6f300d56d150",
+    "id": "f13b0e142f60",
     "source": "World Bank",
-    "title": "Preparation of Resettlement Action Plans (RAPs) in The Gambia",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487092",
-    "country": "WE",
-    "deadline": "2027-01-22",
-    "deadline_days": 37,
+    "title": "Recruitment of an individual IT and digital learning technical advisor to support IOF in preparing specifications and providing technical oversight and quality assurance for the IT assessment and LMS implementation.",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487613",
+    "country": "LE",
+    "deadline": "2027-01-05",
+    "deadline_days": 20,
     "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Regional Electricity Access and BEST Project. Country: Western and Central Africa. Reference: NG-ECOWAS-DEM-583564-CS-CQS.",
+    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Fiscal Management Project. Country: Lebanon. Reference: LB-MOF-574558-CS-INDV.",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
@@ -435,78 +435,40 @@
     "breadth_bonus": 0,
     "flags": {
       "sanctioned": false,
-      "requires_review_sanctions": false,
+      "requires_review_sanctions": true,
       "requires_review_eligibility": false,
       "urgent_deadline": false,
       "expired": false
     },
     "flag_notes": {
-      "sanctions": "",
+      "sanctions": "Partial sanctions (text match): Lebanon (Hezbollah-linked entities)",
       "eligibility": ""
     },
     "raw": {
       "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P167569",
-      "wb_reference": "NG-ECOWAS-DEM-583564-CS-CQS"
+      "wb_project_id": "P181155",
+      "wb_reference": "LB-MOF-574558-CS-INDV"
     },
-    "fetched_at": "2026-12-16T01:56:19.004335+00:00"
+    "fetched_at": "2026-12-16T16:43:44.611634+00:00"
   },
   {
-    "id": "b1b08ebdb115",
+    "id": "34ed931e5833",
     "source": "World Bank",
-    "title": "Preparation of Resettlement Action Plans (RAPs) in Togo",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487195",
-    "country": "WE",
-    "deadline": "2027-01-29",
-    "deadline_days": 44,
+    "title": "Preparation of assessment for 5G infrastructure deployment, design and supervision",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487669",
+    "country": "KO",
+    "deadline": "2027-01-12",
+    "deadline_days": 27,
     "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Regional Electricity Access and BEST Project. Country: Western and Central Africa. Reference: NG-ECOWAS-DEM-583677-CS-CQS.",
+    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Western Balkans Trade and Transport Facilitation 2.0. Country: Kosovo. Reference: TTFP-QCBS-2.2.020A.",
     "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P167569",
-      "wb_reference": "NG-ECOWAS-DEM-583677-CS-CQS"
-    },
-    "fetched_at": "2026-12-16T01:56:19.004163+00:00"
-  },
-  {
-    "id": "2669c63329f4",
-    "source": "World Bank",
-    "title": "Hiring of consulting firm or review and update of type design (for reconstruction and retrofitting), geotechnical investigation, and preparation of DPR and Bidding documents (Incl.  cost estimate, BoQ, bid documents, and procurement support).",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486739",
-    "country": "NE",
-    "deadline": "2026-12-31",
-    "deadline_days": 15,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Nepal Safer Schools Project. Country: Nepal. Reference: NP-CLPIU EDU-581293-CS-QCBS.",
-    "fit_per_area": {
-      "cold_chain": 0,
+      "cold_chain": 1,
       "manufacturing": 0,
       "regulatory": 0,
       "procurement": 0,
       "mel": 0
     },
-    "fit_total": 0,
+    "fit_total": 1,
     "fit_top_area": "cold_chain",
     "breadth_bonus": 0,
     "flags": {
@@ -522,10 +484,10 @@
     },
     "raw": {
       "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P518111",
-      "wb_reference": "NP-CLPIU EDU-581293-CS-QCBS"
+      "wb_project_id": "P507659",
+      "wb_reference": "TTFP-QCBS-2.2.020A"
     },
-    "fetched_at": "2026-12-16T01:56:19.004064+00:00"
+    "fetched_at": "2026-12-16T16:43:44.611981+00:00"
   },
   {
     "id": "8949697b96e7",
@@ -563,7 +525,7 @@
       "published": "2026-11-25T20:44:14+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.005255+00:00"
+    "fetched_at": "2026-12-16T16:43:44.613637+00:00"
   },
   {
     "id": "3934ce1ad0eb",
@@ -601,7 +563,7 @@
       "published": "2026-12-10T08:45:34+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.006104+00:00"
+    "fetched_at": "2026-12-16T16:43:44.615107+00:00"
   },
   {
     "id": "45d415eac8a1",
@@ -639,7 +601,7 @@
       "published": "2026-11-27T17:41:30+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.006549+00:00"
+    "fetched_at": "2026-12-16T16:43:44.615706+00:00"
   },
   {
     "id": "fcf26f07c63e",
@@ -677,7 +639,7 @@
       "published": "2026-09-21T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.007132+00:00"
+    "fetched_at": "2026-12-16T16:43:44.616690+00:00"
   },
   {
     "id": "cfde41930592",
@@ -715,7 +677,7 @@
       "published": "2026-11-22T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.007996+00:00"
+    "fetched_at": "2026-12-16T16:43:44.617525+00:00"
   },
   {
     "id": "7f1cd4c71e19",
@@ -753,7 +715,7 @@
       "published": "2026-09-30T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T01:56:19.008299+00:00"
+    "fetched_at": "2026-12-16T16:43:44.617882+00:00"
   },
   {
     "id": "251ef63ae6a8",
@@ -791,7 +753,7 @@
       "published": "2026-11-14T06:36:54+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T01:56:19.008848+00:00"
+    "fetched_at": "2026-12-16T16:43:44.618544+00:00"
   },
   {
     "id": "d2b9d4f66c45",
@@ -829,6 +791,6 @@
       "published": "2026-08-01T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T01:56:19.008989+00:00"
+    "fetched_at": "2026-12-16T16:43:44.618717+00:00"
   }
 ]
