@@ -1,52 +1,14 @@
 [
   {
-    "id": "f29410280350",
-    "source": "World Bank",
-    "title": "Travaux de réhabilitation des équipements hydromécaniques et électromécaniques des évacuateurs de crues du barrage de Lagdo",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478434",
-    "country": "CA",
-    "deadline": "2027-01-29",
-    "deadline_days": 45,
-    "value_usd": null,
-    "description": "Invitation for Prequalification. Request for Proposals. Project: Valorization of Investments in the Valley of the Benue. Country: Cameroon. Reference: CM-MEADEN-574732-CW-RFP.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 5,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 5,
-    "fit_top_area": "regulatory",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Invitation for Prequalification",
-      "wb_project_id": "P166072",
-      "wb_reference": "CM-MEADEN-574732-CW-RFP"
-    },
-    "fetched_at": "2026-12-15T00:37:17.517593+00:00"
-  },
-  {
-    "id": "5f4388164b21",
+    "id": "0b76a75c1f56",
     "source": "Signal:Biovac",
-    "title": "South Africa’s Biovac aims to dramatically increase vaccine production with help from an EU loan - KRON4",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEd6WUh4bzBwbF9GdXpFeXhRRGlyNnpoa2lPX3pXTFJEWlF6SmZFMnBIV01wUmFPZHdyOV9LMzBPOGExMHU0ZVF5VEEwRThPMUtBSmE3S1VmRHltc2NBcG5zZTVjNEFjaEFZYzdER3BlRWVJNlJEYkkwZFNqQXJYeHdldjNoWWFIZW1kc2dSSWZ6MmVnSmZXSUprYmc5dkZtVTZEQXQ4Tm1sM2dhRHd3b0VXblZKX3hJMkYzQlRrN2JEaGNhSkVJSko0SERBaXBsVWs2bNIB2gFBVV95cUxNWVVFY3gyd0QtaUl1M3FqQUlrYnpxNTZPNTczRUR6LVJQN0dXNGpnckxydjEzS1FVb3p6Nnd5U0RvREJWWktOeS1mSlpzOTZKRlVhbFI2OTBsSVJWQ3FsaXluTFlTV205RWxNb1RTa0k0R0M3QUxEdXA1NVh5U1UzZ3RqQzhIelpuQXJEc08zSXdxZ1d0N2hGcTE3RUg4OFQ0eGh2Ml9pdHBvMGJpd0d0cnQ3d3Jmams2OHNyR3dGUG5Eb1RxWFJhX1JRcXZ4Qk1XM2RIVkI4TUhuUQ?oc=5",
+    "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan - AP News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVMVmtPLUZMZVd2QUFrRjNGM0c5MVRrSDJWcFlLekh2R0VjdEFRNnE1bTZFTFVIc1lDUkItWTY2dkZyckJiVDE1THJSYnBOR2xXUGFabGRMMDhKZVVGTm1tQTIwRHpJWjY5VEdiX01NVTJIT1RBWHh5cTB3YWhXMW1iMVBFQ1M2TDk3VXB4cThUN09wb1IycUN0Yw?oc=5",
     "country": "ZA",
     "deadline": null,
     "deadline_days": null,
     "value_usd": null,
-    "description": "South Africa’s Biovac aims to dramatically increase vaccine production with help from an EU loan &nbsp;&nbsp; KRON4",
+    "description": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan &nbsp;&nbsp; AP News",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 4,
@@ -70,10 +32,10 @@
     },
     "raw": {
       "manufacturer": "Biovac",
-      "published": "2026-11-25T19:58:20+00:00",
+      "published": "2026-11-25T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.519025+00:00"
+    "fetched_at": "2026-12-16T01:56:19.004951+00:00"
   },
   {
     "id": "d50e791d4503",
@@ -111,7 +73,7 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.519277+00:00"
+    "fetched_at": "2026-12-16T01:56:19.005168+00:00"
   },
   {
     "id": "0c51643e2eff",
@@ -149,45 +111,7 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.520627+00:00"
-  },
-  {
-    "id": "ccc7bd6f31bf",
-    "source": "World Bank",
-    "title": "Preparation of Environmental and Social Impact Assessment (ESIA) in The Gambia",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487094",
-    "country": "WE",
-    "deadline": "2027-01-22",
-    "deadline_days": 38,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Regional Electricity Access and BEST Project. Country: Western and Central Africa. Reference: NG-ECOWAS-DEM-583580-CS-CQS.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 4
-    },
-    "fit_total": 4,
-    "fit_top_area": "mel",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P167569",
-      "wb_reference": "NG-ECOWAS-DEM-583580-CS-CQS"
-    },
-    "fetched_at": "2026-12-15T00:37:17.516516+00:00"
+    "fetched_at": "2026-12-16T01:56:19.006218+00:00"
   },
   {
     "id": "c2d452f67b37",
@@ -196,7 +120,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487193",
     "country": "WE",
     "deadline": "2027-01-29",
-    "deadline_days": 45,
+    "deadline_days": 44,
     "value_usd": null,
     "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Regional Electricity Access and BEST Project. Country: Western and Central Africa. Reference: NG-ECOWAS-DEM-583676-CS-CQS.",
     "fit_per_area": {
@@ -225,7 +149,7 @@
       "wb_project_id": "P167569",
       "wb_reference": "NG-ECOWAS-DEM-583676-CS-CQS"
     },
-    "fetched_at": "2026-12-15T00:37:17.516343+00:00"
+    "fetched_at": "2026-12-16T01:56:19.004232+00:00"
   },
   {
     "id": "8cdf3c620e08",
@@ -263,7 +187,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.518891+00:00"
+    "fetched_at": "2026-12-16T01:56:19.005053+00:00"
   },
   {
     "id": "a8937d32ea5d",
@@ -301,7 +225,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.520502+00:00"
+    "fetched_at": "2026-12-16T01:56:19.006318+00:00"
   },
   {
     "id": "3c1e4e10bd09",
@@ -336,10 +260,10 @@
     },
     "raw": {
       "manufacturer": "Biovac",
-      "published": "2026-11-25T23:03:00+00:00",
+      "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.521171+00:00"
+    "fetched_at": "2026-12-16T01:56:19.006749+00:00"
   },
   {
     "id": "7957d095f782",
@@ -377,7 +301,7 @@
       "published": "2026-07-24T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-15T00:37:17.523267+00:00"
+    "fetched_at": "2026-12-16T01:56:19.008618+00:00"
   },
   {
     "id": "2f3cc9a68d76",
@@ -415,7 +339,7 @@
       "published": "2026-07-27T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-15T00:37:17.523718+00:00"
+    "fetched_at": "2026-12-16T01:56:19.009227+00:00"
   },
   {
     "id": "c0b78a3adf25",
@@ -424,7 +348,7 @@
     "url": "https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI",
     "country": "_LMIC",
     "deadline": "2027-03-01",
-    "deadline_days": 76,
+    "deadline_days": 75,
     "value_usd": null,
     "description": "Learn more about our work and how we help accelerate the global health response. Explore how our investments are shaping disease responses. Financial grants to accelerate innovation in global health. Learn more about the difference our work makes in the lives of people in low- and middle-income countries. External evaluations provide independent assessments of our work. Explore the technologies and interventions we're working on. Explore how innovation and partnerships have transformed access to quality health products – and the work that lies ahead. See where our work is being mentioned in the media world. Resources for journalists and media representatives. Explore upcoming speaking engagements and events. How pooled testing could help expand access to tuberculosis (TB) testing MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Call for expressions of interest (EOI) – Stage 2: Expanding access to quality-assured caffeine citrate for the management of apnea of prematurity MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration When extreme heat becomes a pregnancy risk A small device could transform access to testing for multiple diseases A smart investment: The econom",
     "fit_per_area": {
@@ -449,18 +373,18 @@
       "eligibility": ""
     },
     "raw": {},
-    "fetched_at": "2026-12-15T00:37:17.507207+00:00"
+    "fetched_at": "2026-12-16T01:56:18.997703+00:00"
   },
   {
-    "id": "75867655dbea",
+    "id": "99a7256ea6e7",
     "source": "World Bank",
-    "title": "Procurement Specialist",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486913",
-    "country": "FI",
-    "deadline": "2026-12-15",
-    "deadline_days": 0,
+    "title": "Consulting Services for the Preparation of a Vulnerable and Marginalized Groups Plan (VMGP) for DRDIP II Project",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487270",
+    "country": "UG",
+    "deadline": "2026-12-18",
+    "deadline_days": 2,
     "value_usd": null,
-    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Fiji Energy Transformation Project Preparation. Country: Fiji. Reference: FJ-EFL-583907-CS-INDV.",
+    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Uganda Development Response to Displacement Impacts Project Phase II. Country: Uganda. Reference: UG-OPM-584110-CS-CQS.",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
@@ -484,86 +408,10 @@
     },
     "raw": {
       "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P515153",
-      "wb_reference": "FJ-EFL-583907-CS-INDV"
+      "wb_project_id": "P510476",
+      "wb_reference": "UG-OPM-584110-CS-CQS"
     },
-    "fetched_at": "2026-12-15T00:37:17.516936+00:00"
-  },
-  {
-    "id": "93b362a63690",
-    "source": "World Bank",
-    "title": "Hiring Senior Irrigation technical advisor and Operation Management and Maintenance  expert",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486952",
-    "country": "RW",
-    "deadline": "2026-12-24",
-    "deadline_days": 9,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Rwanda Agriculture Sector Project Preparation Grant. Country: Rwanda. Reference: RW-RAB-580301-CS-INDV.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P182109",
-      "wb_reference": "RW-RAB-580301-CS-INDV"
-    },
-    "fetched_at": "2026-12-15T00:37:17.516990+00:00"
-  },
-  {
-    "id": "d72b75d5eee0",
-    "source": "World Bank",
-    "title": "Mykolaiv City: Clusters ML-02, ML-12, ML-16 and ML-18. Preparing technical assessments and design documentation for the capital repairs of the cluster of Multi-Family Buildings",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486948",
-    "country": "UK",
-    "deadline": "2026-12-28",
-    "deadline_days": 13,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Housing Repair for People's Empowerment Project  (HOPE). Country: Ukraine. Reference: HOPE-C2.1-ML-CQS-06.1.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P181200",
-      "wb_reference": "HOPE-C2.1-ML-CQS-06.1"
-    },
-    "fetched_at": "2026-12-15T00:37:17.517720+00:00"
+    "fetched_at": "2026-12-16T01:56:19.003746+00:00"
   },
   {
     "id": "6f300d56d150",
@@ -572,7 +420,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487092",
     "country": "WE",
     "deadline": "2027-01-22",
-    "deadline_days": 38,
+    "deadline_days": 37,
     "value_usd": null,
     "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Regional Electricity Access and BEST Project. Country: Western and Central Africa. Reference: NG-ECOWAS-DEM-583564-CS-CQS.",
     "fit_per_area": {
@@ -601,7 +449,7 @@
       "wb_project_id": "P167569",
       "wb_reference": "NG-ECOWAS-DEM-583564-CS-CQS"
     },
-    "fetched_at": "2026-12-15T00:37:17.516462+00:00"
+    "fetched_at": "2026-12-16T01:56:19.004335+00:00"
   },
   {
     "id": "b1b08ebdb115",
@@ -610,7 +458,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487195",
     "country": "WE",
     "deadline": "2027-01-29",
-    "deadline_days": 45,
+    "deadline_days": 44,
     "value_usd": null,
     "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Regional Electricity Access and BEST Project. Country: Western and Central Africa. Reference: NG-ECOWAS-DEM-583677-CS-CQS.",
     "fit_per_area": {
@@ -639,83 +487,7 @@
       "wb_project_id": "P167569",
       "wb_reference": "NG-ECOWAS-DEM-583677-CS-CQS"
     },
-    "fetched_at": "2026-12-15T00:37:17.516260+00:00"
-  },
-  {
-    "id": "bf06de884906",
-    "source": "World Bank",
-    "title": "Contratação de Consultoria para a realização do Diagnostico e preparação da documentação peças técnicas para a reabilitação do CINFOTEC Talatona",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486903",
-    "country": "AN",
-    "deadline": "2026-12-22",
-    "deadline_days": 7,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Angola Youth Employment Opportunities Project. Country: Angola. Reference: 2.2.3./C-2.2.3/COMP.2/CS/INEFOP-2026/.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 0,
-    "fit_top_area": "cold_chain",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": true,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P505158",
-      "wb_reference": "2.2.3./C-2.2.3/COMP.2/CS/INEFOP-2026/"
-    },
-    "fetched_at": "2026-12-15T00:37:17.517285+00:00"
-  },
-  {
-    "id": "a09ac9f8cb5e",
-    "source": "World Bank",
-    "title": "Contratação de Consultoria para a realização do Diagnostico e preparação da documentação peças tecnicas para a reabilitação do centro profissional Lunda Norte",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486901",
-    "country": "AN",
-    "deadline": "2026-12-22",
-    "deadline_days": 7,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Angola Youth Employment Opportunities Project. Country: Angola. Reference: 2.2.8./C-2.2.8/COMP.2/CS/INEFOP-2026/.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 0,
-    "fit_top_area": "cold_chain",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": true,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P505158",
-      "wb_reference": "2.2.8./C-2.2.8/COMP.2/CS/INEFOP-2026/"
-    },
-    "fetched_at": "2026-12-15T00:37:17.517436+00:00"
+    "fetched_at": "2026-12-16T01:56:19.004163+00:00"
   },
   {
     "id": "2669c63329f4",
@@ -724,7 +496,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486739",
     "country": "NE",
     "deadline": "2026-12-31",
-    "deadline_days": 16,
+    "deadline_days": 15,
     "value_usd": null,
     "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Nepal Safer Schools Project. Country: Nepal. Reference: NP-CLPIU EDU-581293-CS-QCBS.",
     "fit_per_area": {
@@ -753,7 +525,7 @@
       "wb_project_id": "P518111",
       "wb_reference": "NP-CLPIU EDU-581293-CS-QCBS"
     },
-    "fetched_at": "2026-12-15T00:37:17.516141+00:00"
+    "fetched_at": "2026-12-16T01:56:19.004064+00:00"
   },
   {
     "id": "8949697b96e7",
@@ -791,7 +563,7 @@
       "published": "2026-11-25T20:44:14+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.519144+00:00"
+    "fetched_at": "2026-12-16T01:56:19.005255+00:00"
   },
   {
     "id": "3934ce1ad0eb",
@@ -829,7 +601,7 @@
       "published": "2026-12-10T08:45:34+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.520374+00:00"
+    "fetched_at": "2026-12-16T01:56:19.006104+00:00"
   },
   {
     "id": "45d415eac8a1",
@@ -867,7 +639,7 @@
       "published": "2026-11-27T17:41:30+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.520912+00:00"
+    "fetched_at": "2026-12-16T01:56:19.006549+00:00"
   },
   {
     "id": "fcf26f07c63e",
@@ -905,7 +677,7 @@
       "published": "2026-09-21T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.521505+00:00"
+    "fetched_at": "2026-12-16T01:56:19.007132+00:00"
   },
   {
     "id": "cfde41930592",
@@ -943,7 +715,7 @@
       "published": "2026-11-22T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.522551+00:00"
+    "fetched_at": "2026-12-16T01:56:19.007996+00:00"
   },
   {
     "id": "7f1cd4c71e19",
@@ -981,7 +753,45 @@
       "published": "2026-09-30T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-15T00:37:17.522894+00:00"
+    "fetched_at": "2026-12-16T01:56:19.008299+00:00"
+  },
+  {
+    "id": "251ef63ae6a8",
+    "source": "Signal:AVMA",
+    "title": "How a partnership saved millions of children’s lives with vaccines - Gates Foundation",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2Vyelh2OUxaWERXc3h0dm5qeU1EajJIb1BvdjNrUWI3UjBPZlZJUzdHSFU1b19QWHBUaFVXQ2cyTTh3Ym9DMGkzTTFPS0RIcU9iV2lKYS1WV3RialBGNXVnY1dNMHI2UXdZeDMyOXJNbjhXS3lRTVV6ZU9VMG1SVWFsZEVqNFd0dGs3VTU4LVlRMnI0Q21WV0xpTS1xdTg?oc=5",
+    "country": null,
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "How a partnership saved millions of children’s lives with vaccines &nbsp;&nbsp; Gates Foundation",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 0,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "donor": "AVMA",
+      "published": "2026-11-14T06:36:54+00:00",
+      "signal_type": "donor"
+    },
+    "fetched_at": "2026-12-16T01:56:19.008848+00:00"
   },
   {
     "id": "d2b9d4f66c45",
@@ -1019,6 +829,6 @@
       "published": "2026-08-01T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-15T00:37:17.523438+00:00"
+    "fetched_at": "2026-12-16T01:56:19.008989+00:00"
   }
 ]
