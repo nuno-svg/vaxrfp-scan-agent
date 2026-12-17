@@ -1,5 +1,81 @@
 [
   {
+    "id": "577da7e454ae",
+    "source": "World Bank",
+    "title": "Mise en place d'un réseau hydrométrique, d'un système d'information hydrométéorologique pour le bassin du fleuve Bénoué et d’un système d'alerte précoce des crues pour les zones en aval du barrage de Lagdo, sur  le corridor de la Bénoué jusqu'au Nigeria",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478436",
+    "country": "CA",
+    "deadline": "2027-01-28",
+    "deadline_days": 42,
+    "value_usd": null,
+    "description": "Invitation for Prequalification. Request for Proposals. Project: Valorization of Investments in the Valley of the Benue. Country: Cameroon. Reference: CM-MEADEN-560476-GO-RFP.",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 5,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 5,
+    "fit_top_area": "regulatory",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "wb_notice_type": "Invitation for Prequalification",
+      "wb_project_id": "P166072",
+      "wb_reference": "CM-MEADEN-560476-GO-RFP"
+    },
+    "fetched_at": "2026-12-17T12:24:56.357574+00:00"
+  },
+  {
+    "id": "f29410280350",
+    "source": "World Bank",
+    "title": "Travaux de réhabilitation des équipements hydromécaniques et électromécaniques des évacuateurs de crues du barrage de Lagdo",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478434",
+    "country": "CA",
+    "deadline": "2027-01-29",
+    "deadline_days": 43,
+    "value_usd": null,
+    "description": "Invitation for Prequalification. Request for Proposals. Project: Valorization of Investments in the Valley of the Benue. Country: Cameroon. Reference: CM-MEADEN-574732-CW-RFP.",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 5,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 5,
+    "fit_top_area": "regulatory",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "wb_notice_type": "Invitation for Prequalification",
+      "wb_project_id": "P166072",
+      "wb_reference": "CM-MEADEN-574732-CW-RFP"
+    },
+    "fetched_at": "2026-12-17T12:24:56.357283+00:00"
+  },
+  {
     "id": "5f4388164b21",
     "source": "Signal:Biovac",
     "title": "South Africa’s Biovac aims to dramatically increase vaccine production with help from an EU loan - KRON4",
@@ -35,7 +111,7 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.613401+00:00"
+    "fetched_at": "2026-12-17T12:24:56.362723+00:00"
   },
   {
     "id": "d50e791d4503",
@@ -73,7 +149,7 @@
       "published": "2026-11-25T19:58:20+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.613770+00:00"
+    "fetched_at": "2026-12-17T12:24:56.363221+00:00"
   },
   {
     "id": "0c51643e2eff",
@@ -111,7 +187,7 @@
       "published": "2026-11-25T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.613899+00:00"
+    "fetched_at": "2026-12-17T12:24:56.363387+00:00"
   },
   {
     "id": "8cdf3c620e08",
@@ -149,7 +225,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.613525+00:00"
+    "fetched_at": "2026-12-17T12:24:56.362894+00:00"
   },
   {
     "id": "a8937d32ea5d",
@@ -187,7 +263,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.614017+00:00"
+    "fetched_at": "2026-12-17T12:24:56.363544+00:00"
   },
   {
     "id": "b40a9a86da17",
@@ -225,7 +301,7 @@
       "published": "2026-11-28T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.615399+00:00"
+    "fetched_at": "2026-12-17T12:24:56.363941+00:00"
   },
   {
     "id": "3c1e4e10bd09",
@@ -263,7 +339,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.615954+00:00"
+    "fetched_at": "2026-12-17T12:24:56.364719+00:00"
   },
   {
     "id": "7957d095f782",
@@ -301,7 +377,7 @@
       "published": "2026-07-24T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T16:43:44.618249+00:00"
+    "fetched_at": "2026-12-17T12:24:56.368291+00:00"
   },
   {
     "id": "2f3cc9a68d76",
@@ -339,7 +415,7 @@
       "published": "2026-07-27T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T16:43:44.618995+00:00"
+    "fetched_at": "2026-12-17T12:24:56.369338+00:00"
   },
   {
     "id": "c0b78a3adf25",
@@ -348,7 +424,7 @@
     "url": "https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI",
     "country": "_LMIC",
     "deadline": "2027-03-01",
-    "deadline_days": 75,
+    "deadline_days": 74,
     "value_usd": null,
     "description": "Learn more about our work and how we help accelerate the global health response. Explore how our investments are shaping disease responses. Financial grants to accelerate innovation in global health. Learn more about the difference our work makes in the lives of people in low- and middle-income countries. External evaluations provide independent assessments of our work. Explore the technologies and interventions we're working on. Explore how innovation and partnerships have transformed access to quality health products – and the work that lies ahead. See where our work is being mentioned in the media world. Resources for journalists and media representatives. Explore upcoming speaking engagements and events. How pooled testing could help expand access to tuberculosis (TB) testing MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Call for expressions of interest (EOI) – Stage 2: Expanding access to quality-assured caffeine citrate for the management of apnea of prematurity MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration When extreme heat becomes a pregnancy risk A small device could transform access to testing for multiple diseases A smart investment: The econom",
     "fit_per_area": {
@@ -373,18 +449,18 @@
       "eligibility": ""
     },
     "raw": {},
-    "fetched_at": "2026-12-16T16:43:44.604418+00:00"
+    "fetched_at": "2026-12-17T12:24:56.346013+00:00"
   },
   {
-    "id": "0b3059af5ebc",
+    "id": "fce3c6e0e38b",
     "source": "World Bank",
-    "title": "Review of Construction Drawings for Renovation of One Health International Research Institute Platform and Upgrading of Key Laboratories.（3.3.1）",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487530",
-    "country": "CH",
-    "deadline": "2026-12-16",
-    "deadline_days": 0,
+    "title": "Consultancy for Reproductive Biology Studies of Important Reef Fish Species",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487895",
+    "country": "MA",
+    "deadline": "2026-12-28",
+    "deadline_days": 11,
     "value_usd": null,
-    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: China Emerging Infectious Diseases Prevention, Preparedness and Response Project. Country: China. Reference: HN-FC-96.",
+    "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Transforming Fisheries Sector Management in South-West Indian Ocean Region and Maldives Project (Tra. Country: Maldives. Reference: MV-MOFMRA-580276-CS-CQS.",
     "fit_per_area": {
       "cold_chain": 0,
       "manufacturing": 0,
@@ -399,82 +475,6 @@
       "sanctioned": false,
       "requires_review_sanctions": false,
       "requires_review_eligibility": false,
-      "urgent_deadline": true,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P173746",
-      "wb_reference": "HN-FC-96"
-    },
-    "fetched_at": "2026-12-16T16:43:44.611161+00:00"
-  },
-  {
-    "id": "f13b0e142f60",
-    "source": "World Bank",
-    "title": "Recruitment of an individual IT and digital learning technical advisor to support IOF in preparing specifications and providing technical oversight and quality assurance for the IT assessment and LMS implementation.",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487613",
-    "country": "LE",
-    "deadline": "2027-01-05",
-    "deadline_days": 20,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Individual Consultant Selection. Project: Fiscal Management Project. Country: Lebanon. Reference: LB-MOF-574558-CS-INDV.",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 2,
-      "mel": 0
-    },
-    "fit_total": 2,
-    "fit_top_area": "procurement",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": true,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "Partial sanctions (text match): Lebanon (Hezbollah-linked entities)",
-      "eligibility": ""
-    },
-    "raw": {
-      "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P181155",
-      "wb_reference": "LB-MOF-574558-CS-INDV"
-    },
-    "fetched_at": "2026-12-16T16:43:44.611634+00:00"
-  },
-  {
-    "id": "34ed931e5833",
-    "source": "World Bank",
-    "title": "Preparation of assessment for 5G infrastructure deployment, design and supervision",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487669",
-    "country": "KO",
-    "deadline": "2027-01-12",
-    "deadline_days": 27,
-    "value_usd": null,
-    "description": "Request for Expression of Interest. Quality And Cost-Based Selection. Project: Western Balkans Trade and Transport Facilitation 2.0. Country: Kosovo. Reference: TTFP-QCBS-2.2.020A.",
-    "fit_per_area": {
-      "cold_chain": 1,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 1,
-    "fit_top_area": "cold_chain",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
       "urgent_deadline": false,
       "expired": false
     },
@@ -484,10 +484,10 @@
     },
     "raw": {
       "wb_notice_type": "Request for Expression of Interest",
-      "wb_project_id": "P507659",
-      "wb_reference": "TTFP-QCBS-2.2.020A"
+      "wb_project_id": "P179242",
+      "wb_reference": "MV-MOFMRA-580276-CS-CQS"
     },
-    "fetched_at": "2026-12-16T16:43:44.611981+00:00"
+    "fetched_at": "2026-12-17T12:24:56.358546+00:00"
   },
   {
     "id": "8949697b96e7",
@@ -525,7 +525,7 @@
       "published": "2026-11-25T20:44:14+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.613637+00:00"
+    "fetched_at": "2026-12-17T12:24:56.363044+00:00"
   },
   {
     "id": "3934ce1ad0eb",
@@ -563,7 +563,7 @@
       "published": "2026-12-10T08:45:34+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.615107+00:00"
+    "fetched_at": "2026-12-17T12:24:56.364374+00:00"
   },
   {
     "id": "45d415eac8a1",
@@ -598,10 +598,10 @@
     },
     "raw": {
       "manufacturer": "Biovac",
-      "published": "2026-11-27T17:41:30+00:00",
+      "published": "2026-11-27T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.615706+00:00"
+    "fetched_at": "2026-12-17T12:24:56.365134+00:00"
   },
   {
     "id": "fcf26f07c63e",
@@ -639,45 +639,7 @@
       "published": "2026-09-21T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.616690+00:00"
-  },
-  {
-    "id": "cfde41930592",
-    "source": "Signal:Aspen Pharmacare",
-    "title": "Woman sues health minister and Aspen, alleging Covid vaccine gave her autoimmune disease - News24",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODh0X1ZPaUpzWGkwbmhFeXZEZ1RwajBqaUs1cnhnMllQUjh4ejhRRWd0WkZETGhJN09IQno2NC1Gejd3MXJHTE0yckp6bDJVRXZOMngwUDluUGJQcmYwTVhFM0p3Wm02eW12d0lJdjhiTl9kVU5WX29oTlNEV1I2UTRqMFVKcVp6alVBWXJwa3pGeEk3X3RfTHdmZWNPckh3d0tlOVozallGWnlxeDFjdUtSMVhkQkZDQ1F6U2J2cmNjTmd6eFllLWxwbjMxQmppQklWTy1vQkVQQ2ROanZ5LVh3?oc=5",
-    "country": null,
-    "deadline": null,
-    "deadline_days": null,
-    "value_usd": null,
-    "description": "Woman sues health minister and Aspen, alleging Covid vaccine gave her autoimmune disease &nbsp;&nbsp; News24",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 0,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 0,
-    "fit_top_area": "cold_chain",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "manufacturer": "Aspen Pharmacare",
-      "published": "2026-11-22T08:00:00+00:00",
-      "signal_type": "manufacturer"
-    },
-    "fetched_at": "2026-12-16T16:43:44.617525+00:00"
+    "fetched_at": "2026-12-17T12:24:56.365770+00:00"
   },
   {
     "id": "7f1cd4c71e19",
@@ -715,7 +677,45 @@
       "published": "2026-09-30T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-16T16:43:44.617882+00:00"
+    "fetched_at": "2026-12-17T12:24:56.367346+00:00"
+  },
+  {
+    "id": "4ec8c39097ec",
+    "source": "Signal:GIZ",
+    "title": "Trade Ministry launches pharmaceutical policy to double local medicine production - MyJoyOnline",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEROeUY2VGlaRms2aTZHZ3JUNEtuZTJJX1YwNnFhNjRrTE1QOUZyVVA0eTE0RGtXYzhrT1hITGFnaDk3R1QtYmJFY1N0TmYtcjQxQi15M0tzRENsV1JEckNJRkhnMnhTZDY2V0h1NDR1emhFRTA1emdsVGpxQ1c1N1dWT3F0Y19aOHA2UU9CeXB6MlEwRlZRdk5KM1ZRWDRwemlRa1pscHpib1NCa0I4?oc=5",
+    "country": null,
+    "deadline": null,
+    "deadline_days": null,
+    "value_usd": null,
+    "description": "Trade Ministry launches pharmaceutical policy to double local medicine production &nbsp;&nbsp; MyJoyOnline",
+    "fit_per_area": {
+      "cold_chain": 0,
+      "manufacturing": 0,
+      "regulatory": 0,
+      "procurement": 0,
+      "mel": 0
+    },
+    "fit_total": 0,
+    "fit_top_area": "cold_chain",
+    "breadth_bonus": 0,
+    "flags": {
+      "sanctioned": false,
+      "requires_review_sanctions": false,
+      "requires_review_eligibility": false,
+      "urgent_deadline": false,
+      "expired": false
+    },
+    "flag_notes": {
+      "sanctions": "",
+      "eligibility": ""
+    },
+    "raw": {
+      "donor": "GIZ",
+      "published": "2026-10-29T07:00:00+00:00",
+      "signal_type": "donor"
+    },
+    "fetched_at": "2026-12-17T12:24:56.368072+00:00"
   },
   {
     "id": "251ef63ae6a8",
@@ -753,7 +753,7 @@
       "published": "2026-11-14T06:36:54+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T16:43:44.618544+00:00"
+    "fetched_at": "2026-12-17T12:24:56.368681+00:00"
   },
   {
     "id": "d2b9d4f66c45",
@@ -791,6 +791,6 @@
       "published": "2026-08-01T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-16T16:43:44.618717+00:00"
+    "fetched_at": "2026-12-17T12:24:56.368943+00:00"
   }
 ]
