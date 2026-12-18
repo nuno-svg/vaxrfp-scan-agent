@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-17T12:24:56.369367+00:00",
-  "duration_seconds": 54.638985,
+  "last_run": "2026-12-18T12:00:42.070182+00:00",
+  "duration_seconds": 56.316606,
   "source_stats": {
     "ReliefWeb": {
       "fetched": 0,
@@ -39,15 +39,15 @@
       "errors": 0
     },
     "Manufacturer Signals": {
-      "fetched": 18,
+      "fetched": 17,
       "errors": 0
     },
     "Donor Signals": {
-      "fetched": 5,
+      "fetched": 4,
       "errors": 0
     }
   },
-  "total_kept": 21,
+  "total_kept": 19,
   "total_excluded": 158,
   "exclusion_breakdown": {
     "gate": 138,
