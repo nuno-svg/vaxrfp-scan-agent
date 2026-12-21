@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-20T11:40:32.744160+00:00",
-  "duration_seconds": 50.507056,
+  "last_run": "2026-12-21T14:17:46.510478+00:00",
+  "duration_seconds": 56.632932,
   "source_stats": {
     "ReliefWeb": {
       "fetched": 0,
@@ -47,14 +47,14 @@
       "errors": 0
     }
   },
-  "total_kept": 21,
-  "total_excluded": 156,
+  "total_kept": 22,
+  "total_excluded": 155,
   "exclusion_breakdown": {
-    "gate": 134,
-    "expired": 8,
-    "bmgf_strict": 1,
-    "goods": 10,
-    "sanctioned": 3
+    "expired": 6,
+    "gate": 131,
+    "sanctioned": 5,
+    "goods": 12,
+    "bmgf_strict": 1
   },
   "min_value_usd": 50000,
   "urgent_days_threshold": 7
