@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-23T13:08:35.649811+00:00",
-  "duration_seconds": 64.752825,
+  "last_run": "2026-12-24T13:16:49.086405+00:00",
+  "duration_seconds": 68.263197,
   "source_stats": {
     "ReliefWeb": {
       "fetched": 0,
@@ -31,7 +31,7 @@
       "errors": 0
     },
     "World Bank": {
-      "fetched": 53,
+      "fetched": 52,
       "errors": 0
     },
     "UNGM": {
@@ -39,7 +39,7 @@
       "errors": 0
     },
     "Manufacturer Signals": {
-      "fetched": 17,
+      "fetched": 16,
       "errors": 0
     },
     "Donor Signals": {
@@ -47,10 +47,10 @@
       "errors": 0
     }
   },
-  "total_kept": 21,
-  "total_excluded": 155,
+  "total_kept": 20,
+  "total_excluded": 154,
   "exclusion_breakdown": {
-    "gate": 136,
+    "gate": 135,
     "expired": 5,
     "bmgf_strict": 1,
     "goods": 10,
