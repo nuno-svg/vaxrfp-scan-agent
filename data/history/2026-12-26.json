@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "last_run": "2026-12-26T12:28:44.640335+00:00",
+    "duration_seconds": 59.97366,
+    "source_stats": {
+      "ReliefWeb": {
+        "fetched": 0,
+        "errors": 0
+      },
+      "GAVI": {
+        "fetched": 0,
+        "errors": 0
+      },
+      "UNITAID": {
+        "fetched": 1,
+        "errors": 0
+      },
+      "Africa CDC": {
+        "fetched": 0,
+        "errors": 0
+      },
+      "TED Europa": {
+        "fetched": 100,
+        "errors": 0
+      },
+      "CEPI": {
+        "fetched": 0,
+        "errors": 0
+      },
+      "BMGF": {
+        "fetched": 1,
+        "errors": 0
+      },
+      "World Bank": {
+        "fetched": 48,
+        "errors": 0
+      },
+      "UNGM": {
+        "fetched": 0,
+        "errors": 0
+      },
+      "Manufacturer Signals": {
+        "fetched": 18,
+        "errors": 0
+      },
+      "Donor Signals": {
+        "fetched": 3,
+        "errors": 0
+      }
+    },
+    "total_kept": 18,
+    "total_excluded": 153,
+    "exclusion_breakdown": {
+      "gate": 134,
+      "expired": 5,
+      "bmgf_strict": 1,
+      "goods": 10,
+      "sanctioned": 3
+    },
+    "min_value_usd": 50000,
+    "urgent_days_threshold": 7
+  },
+  "opportunities": [
+    {
+      "id": "577da7e454ae",
+      "source": "World Bank",
+      "title": "Mise en place d'un réseau hydrométrique, d'un système d'information hydrométéorologique pour le bassin du fleuve Bénoué et d’un système d'alerte précoce des crues pour les zones en aval du barrage de Lagdo, sur  le corridor de la Bénoué jusqu'au Nigeria",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478436",
+      "country": "CA",
+      "deadline": "2027-01-28",
+      "deadline_days": 33,
+      "value_usd": null,
+      "description": "Invitation for Prequalification. Request for Proposals. Project: Valorization of Investments in the Valley of the Benue. Country: Cameroon. Reference: CM-MEADEN-560476-GO-RFP.",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 5,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 5,
+      "fit_top_area": "regulatory",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "wb_notice_type": "Invitation for Prequalification",
+        "wb_project_id": "P166072",
+        "wb_reference": "CM-MEADEN-560476-GO-RFP"
+      },
+      "fetched_at": "2026-12-26T12:28:44.632069+00:00"
+    },
+    {
+      "id": "f29410280350",
+      "source": "World Bank",
+      "title": "Travaux de réhabilitation des équipements hydromécaniques et électromécaniques des évacuateurs de crues du barrage de Lagdo",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478434",
+      "country": "CA",
+      "deadline": "2027-01-29",
+      "deadline_days": 34,
+      "value_usd": null,
+      "description": "Invitation for Prequalification. Request for Proposals. Project: Valorization of Investments in the Valley of the Benue. Country: Cameroon. Reference: CM-MEADEN-574732-CW-RFP.",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 5,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 5,
+      "fit_top_area": "regulatory",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "wb_notice_type": "Invitation for Prequalification",
+        "wb_project_id": "P166072",
+        "wb_reference": "CM-MEADEN-574732-CW-RFP"
+      },
+      "fetched_at": "2026-12-26T12:28:44.631884+00:00"
+    },
+    {
+      "id": "0b76a75c1f56",
+      "source": "Signal:Biovac",
+      "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVMVmtPLUZMZVd2QUFrRjNGM0c5MVRrSDJWcFlLekh2R0VjdEFRNnE1bTZFTFVIc1lDUkItWTY2dkZyckJiVDE1THJSYnBOR2xXUGFabGRMMDhKZVVGTm1tQTIwRHpJWjY5VEdiX01NVTJIT1RBWHh5cTB3YWhXMW1iMVBFQ1M2TDk3VXB4cThUN09wb1IycUN0Yw?oc=5",
+      "country": "ZA",
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan &nbsp;&nbsp; AP News",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 3,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 5,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 1,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-11-25T08:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.635634+00:00"
+    },
+    {
+      "id": "4b223cee1632",
+      "source": "TED",
+      "title": "Germany – Pharmaceutical products – Abschluss nicht-exklusiver Rabattvereinbarungen nach § 130 a Abs. 8 SGB V ab dem 01.01.2027",
+      "url": "https://ted.europa.eu/en/notice/739900-2026",
+      "country": "DE",
+      "deadline": "2028-11-10",
+      "deadline_days": 685,
+      "value_usd": null,
+      "description": "GWQ ServicePlus AG. Die GWQ ServicePlus AG beabsichtigt, nicht exklusive Rabattvereinbarungen nach § 130a Abs. 8 SGB V zu dem o. a. Wirkstoff mit Vertragsstart zum 01.01.2027 zu schließen. Diesem Vertrag können zu jeder Zeit der Vertragslaufzeit alle interessierten Unternehmen zu den gleichen Bedingungen beitreten (Zulassungsmodell). Die GWQ geht davon aus, dass dieses Verfahren auf Grund einer fehlenden Auswahlentscheidung und mithin der diskriminierungsfreien Zugangsmöglichkeit aller pharmazeutischen Unternehmen nicht in den Anwendungsbereich des Kartellvergaberechts fällt. Die Vertragsunterlagen, die teilnehmenden Krankenkassen und deren Umsätze sowie die Termine für die Meldung des Vertrags sind auf dem Vergabeportal der GWQ ServicePlus AG unter https://vergabeportal.gwq-serviceplus.de/arzneimittel einzusehen und herunterzuladen. Bis zum Start exklusiver Verträge steht diese Übergangsvereinbarung allen Marktteilnehmern zum Beitritt offen. Bei Eingang der unterzeichneten Verträge / Erklärung und Nachweise zum 10.12.2026 kann eine erstmalige Meldung zum 01.01.2027 realisiert werden. Folgende Unterlagen sind einzureichen: unterzeichneter Vertrag in doppelter Ausfertigung; einen Nachweis über die arzneimittelrechtliche Zulassung mittels Auszug aus dem öffentlichen Teil der AMIceDatenbank; unterzeichnete Eigenerklärung (Anlage 3). Liste der vertragsgegenständlichen PZN (Anlage 4), Eigenerklärung zur EU-Verordnung (Anlage 5). Alle einzureichenden Unterlagen können mit der quali",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 4
+      },
+      "fit_total": 4,
+      "fit_top_area": "mel",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "ted_publication_number": "739900-2026"
+      },
+      "fetched_at": "2026-12-26T12:28:44.627572+00:00"
+    },
+    {
+      "id": "8cdf3c620e08",
+      "source": "Signal:Biovac",
+      "title": "South Africa’s Biovac to boost its vaccine production with EU loan - European Interest",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzE2N2U2ZE12c3U5UVNLR2tvUGVHbDRNbmVWUzZaOENOLUxqd0RwdWxRVWEtSzkzVUkzaklMMkt0dzVpaWFWS3NCUC1Qa29raG1wVTI0VGZsNGJUVTVIWUZ4WTFXcHhlVThiNU1RbGRsb0gzVWdlcVJoeVN5ajY3MEZXak5IYmhyOHBMSGx1TDFpc2d3bkFGXzh3dHM2TGs?oc=5",
+      "country": "ZA",
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "South Africa’s Biovac to boost its vaccine production with EU loan &nbsp;&nbsp; European Interest",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 4,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-11-26T08:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.635748+00:00"
+    },
+    {
+      "id": "a8937d32ea5d",
+      "source": "Signal:Biovac",
+      "title": "Pix of the Day, 26th November 2026: South Africa's Biovac bets on African vaccine production - Africanews",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVm5ubTFIMk1zRnRWdmFsVGtoZWRYNWhvY1NLSkc5X1hlSVBUMEticFBsSXE5OVY5R3Z4dDdGVHVveHpqN21rV2Z0SGh4SDl4Rm9QSzlqYlhoMzJsOVdvM1lvRXRkOGdwZ1d0dlljMHZ0UGNwcERwZ3ltN0pnWjA1S0RZM2lFbURTeFVKOE5OeHhTVHdHZy01LThUZUZFOG5oT2VyQWtkdXN1LURtUVhtbjFxLVJEUnlhakYxSlhENjRjMlVjdU440gHMAUFVX3lxTFBCMEJ6TWRSVkhPaWdRc0RtS3lRcF9vSlplalBKRW1HeWpfSjJjRnR3cWdJOUlDVnFDZlJnZm1LS2h0cTRRQkVYVmFKY1BBZ2RPZFFSbkEtam5kZFhoSW5kOGpFUnNjRUtsa2ZhOUhUTnpaTmVJeTlUbkZtV29fcWRWV2RuRmlDODB4UEhTUGhQbV9TcHkzQnF4akpCRWVQWFloZEdjY1pVVXJJUEJPZEtXZEpSOUZyUE5hYWNVUURCVkMzZnlXX2F4RE5QOA?oc=5",
+      "country": "ZA",
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "Pix of the Day, 26th November 2026: South Africa's Biovac bets on African vaccine production &nbsp;&nbsp; Africanews",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 4,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-11-26T08:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.635970+00:00"
+    },
+    {
+      "id": "b40a9a86da17",
+      "source": "Signal:Biovac",
+      "title": "Vaccine Manufacturing in Africa Gets $108M Boost in Cape Town - The Borgen Project",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFTnl6V1lSYjBxckpHRWlmZkUyR3hsZkFabzR3STNzc2ZyS0hIQzZOQkdsMEpWb2sxVjRxX3phQmNmb2dlb3Nnc0lKS0JzSWVNakRLVzlRckRnU1hOOW1hR0c2X3RXZjVXM2hjTQ?oc=5",
+      "country": null,
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "Vaccine Manufacturing in Africa Gets $108M Boost in Cape Town &nbsp;&nbsp; The Borgen Project",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 4,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-11-28T08:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.636234+00:00"
+    },
+    {
+      "id": "3c1e4e10bd09",
+      "source": "Signal:Biovac",
+      "title": "Biovac Plans to Expand African Vaccine Production by 2028 - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fYUJPRUFieldSUHV0VkFQV3ZaNGFTS3huRVZGaElUX0w1UXQ3b1BCdWYyVUlNVWgxSE5XLW1qOHVHUWVhNVRLZjhMTDAtQXhiYnk0T0hZbU11cDR6a0RJdnJSYWVmZEU?oc=5",
+      "country": null,
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "Biovac Plans to Expand African Vaccine Production by 2028 &nbsp;&nbsp; cwibc.co.id",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 4,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-11-26T08:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.636789+00:00"
+    },
+    {
+      "id": "338497e67d92",
+      "source": "Signal:EVA Pharma",
+      "title": "EDA Chairman Meets with Representatives of Eli Lilly and EVA Pharma to Strengthen Cooperation, Localize Pharmaceutical Manufacturing, and Support Access to Innovative pharmaceutical products - EDA",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNMFVQYjhzSlNtczhkZVRzYTNoYnJXb1ZoRHQyeVJyRWJ0WE1pOEJORFZ2N1E3UWRPeUVmSU0welJRbkZ4V3VJMXVmREtoZFd1QkhOSXZJNl9wWjZFWGFxZldXaGlYSWgyMkt5ekhIMmlBVzZLMzFJQ05uVWlZVjF6bVlkTVdkdGRpc3U1NkRISjE1bTVLV0E4YkZBRjR4aWdqNDRxZlk1TDFpcmdJT1Z0bklSOThibTlZRDFlWnhfZDdDR19SSWpORDhLQ0kxRjZrdXB6VGFVSFJ3NFhPajU1WU5xU3FwbHp4XzVDaDhjSTA5dnpTVnM4U2plWDVtUTV3X1ZCMUFFcTUtQmF3MXE2OUNaUGQ2TkJDcHNJbUQzTURfcmg2VjBsU3RHUnFCZFpPaWpzeHFGU0h3WXhzUXVUYnhFSHdVa3VlamFxcmdQRUpkbVJE?oc=5",
+      "country": null,
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "EDA Chairman Meets with Representatives of Eli Lilly and EVA Pharma to Strengthen Cooperation, Localize Pharmaceutical Manufacturing, and Support Access to Innovative pharmaceutical products &nbsp;&nbsp; EDA",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 4,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "EVA Pharma",
+        "published": "2026-12-03T08:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.637574+00:00"
+    },
+    {
+      "id": "f91379b1877d",
+      "source": "Signal:KfW",
+      "title": "2026 - Advanced vaccine production in Africa to be boosted - Wits University",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVFoWlZ1MDdVUW9SYjJIaE52MThpeXY2NUZGV3YwbDhJc3VsbW1ac0hpdExyVGthR2xHSWhtb2I3YUJNR0c0UFYtRjJweDN3Q3EySmpMMjhLZmJfNDljRDVKaEtSQ2g5TnFqc2ZKbnd4a0NnMkVMWFJ3V2VUb1A0VWtWS0xtVUFpbkh2a0NXVzM3LXVwRjhsMnBsNVc3SUFjUHoyOVJaaGdnUHVkQ1E?oc=5",
+      "country": null,
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "2026 - Advanced vaccine production in Africa to be boosted &nbsp;&nbsp; Wits University",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 4,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "donor": "KfW",
+        "published": "2026-12-03T08:00:00+00:00",
+        "signal_type": "donor"
+      },
+      "fetched_at": "2026-12-26T12:28:44.639983+00:00"
+    },
+    {
+      "id": "fab1897fdc1b",
+      "source": "Signal:AVMA",
+      "title": "South Africa: African Development Bank and Biovac sign $15 million agreement to advance Africa's first end-to-end cholera vaccine production | AfDB - African Development Bank Group",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOVFRcDdCLTF5WVJQVEszczRrOVJhM0o0SVJoa2ZQcXJTVFl6Vmh3ZnpUTjZIWHlWTkpleXhNQUtxaWZuakpfOEw5Nm9xWEVFamNhZDNsb2lhUHhxQ2lNMWpoeVFKRkxtNDlwUFhBMm1Ed3JPamJVY3NwZ1V2RGVHOGhTRE5USDJBT2VVYXliUGd6a0VNREtpYVF3YTd3bXFYRlpvMXRlSDI4UV9IMnotblExYjlwa05DZHdGeFVNSjRwZENMNTlLNUwxeHBPNnBnZ283WVlQZ2lWTXpLSUN0Q1lhYnVaSWtiSG5JenptZXdXb21jcm5wN0RISlRsLVA4MEZoM0E1R3Y?oc=5",
+      "country": "ZA",
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "South Africa: African Development Bank and Biovac sign $15 million agreement to advance Africa's first end-to-end cholera vaccine production | AfDB &nbsp;&nbsp; African Development Bank Group",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 4,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 4,
+      "fit_top_area": "manufacturing",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "donor": "AVMA",
+        "published": "2026-07-24T07:00:00+00:00",
+        "signal_type": "donor"
+      },
+      "fetched_at": "2026-12-26T12:28:44.640148+00:00"
+    },
+    {
+      "id": "c0b78a3adf25",
+      "source": "UNITAID",
+      "title": "Delivering Greater Health Equity and Impact through People-Centered, Integrated TB and Hepatitis C Care in…",
+      "url": "https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI",
+      "country": "_LMIC",
+      "deadline": "2027-03-01",
+      "deadline_days": 65,
+      "value_usd": null,
+      "description": "Learn more about our work and how we help accelerate the global health response. Explore how our investments are shaping disease responses. Financial grants to accelerate innovation in global health. Learn more about the difference our work makes in the lives of people in low- and middle-income countries. External evaluations provide independent assessments of our work. Explore the technologies and interventions we're working on. Explore how innovation and partnerships have transformed access to quality health products – and the work that lies ahead. See where our work is being mentioned in the media world. Resources for journalists and media representatives. Explore upcoming speaking engagements and events. How pooled testing could help expand access to tuberculosis (TB) testing MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Call for expressions of interest (EOI) – Stage 2: Expanding access to quality-assured caffeine citrate for the management of apnea of prematurity MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration When extreme heat becomes a pregnancy risk A small device could transform access to testing for multiple diseases A smart investment: The econom",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 3
+      },
+      "fit_total": 3,
+      "fit_top_area": "mel",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {},
+      "fetched_at": "2026-12-26T12:28:44.623059+00:00"
+    },
+    {
+      "id": "fce3c6e0e38b",
+      "source": "World Bank",
+      "title": "Consultancy for Reproductive Biology Studies of Important Reef Fish Species",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487895",
+      "country": "MA",
+      "deadline": "2026-12-28",
+      "deadline_days": 2,
+      "value_usd": null,
+      "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Transforming Fisheries Sector Management in South-West Indian Ocean Region and Maldives Project (Tra. Country: Maldives. Reference: MV-MOFMRA-580276-CS-CQS.",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 2,
+        "mel": 0
+      },
+      "fit_total": 2,
+      "fit_top_area": "procurement",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": true,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "wb_notice_type": "Request for Expression of Interest",
+        "wb_project_id": "P179242",
+        "wb_reference": "MV-MOFMRA-580276-CS-CQS"
+      },
+      "fetched_at": "2026-12-26T12:28:44.632731+00:00"
+    },
+    {
+      "id": "8949697b96e7",
+      "source": "Signal:Biovac",
+      "title": "EIB lends South Africa's Biovac €75M to build African vaccine plant - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVI3WVJUaHl5UXZqR2RLa2JodEhkMG9RSXBuc0o5dEpZOTRMRGFRU1NZeFZMeVRlSUE0b3MtVHdJSDJnbWpNdDdybnFuMGNhRzI1cjNqRHlYUFplUkF2MjlhNVdhSjBGMG5zZHQ4dmQ1cGF2VUNBeE1DRGI3S2ZZamtyVXhNYmtZb2VEMHZFLTlnc1dRbUJjWDEwVjNKUXVvdFE?oc=5",
+      "country": "ZA",
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "EIB lends South Africa's Biovac €75M to build African vaccine plant &nbsp;&nbsp; Dealroom",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 0,
+      "fit_top_area": "cold_chain",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-11-26T08:05:03+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.635853+00:00"
+    },
+    {
+      "id": "3934ce1ad0eb",
+      "source": "Signal:Biovac",
+      "title": "Inside a Cape Town company’s bid to make SA’s first commercial vaccine from scratch - Spotlight",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXZhbURXanRQMUdQR1NZZDh4WV9ZV2hXeTB2dVBueFczdHdMcm42SFN3WU84dUVRZTkyaUFCazNBUmJvQlF5cElIcDZpWDIwU01KTWU4Mm93SmFrRmduSEQwYXZlWU52YmxYN0pNTGFLYkNZcWVtWGE5X3VWWHBJVTVhbXJRZ2ZkN25pTjN0THg1cFBrZGs4cXEyMFE0ZnRXWi1XY2w2bUo2ZHJsYjZZT2FValA2eUhMWF94dGhuVUNaQQ?oc=5",
+      "country": null,
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "Inside a Cape Town company’s bid to make SA’s first commercial vaccine from scratch &nbsp;&nbsp; Spotlight",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 0,
+      "fit_top_area": "cold_chain",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-12-10T08:45:34+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.636544+00:00"
+    },
+    {
+      "id": "45d415eac8a1",
+      "source": "Signal:Biovac",
+      "title": "Biovac targets 150 million vaccine doses a year in Cape Town expansion - London Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDJBZG5EajdyVFlRcTQyWkNISzVyVzVwb01pNVUxb2FrYmc4WmJ3UVhZU1BsQTU5QU5iTURIZW1fLUR5eDJfTUdnSnVTSGFDRll3NV9QSVZGY2Nmc3VpMHNVQ05PZHRXM2JRVVVicF9JNkthWmJCcFh0dGgtSFQ4dW1CY0lzT0cycmdtcUgwQk53b1JTWm5vSktveFNyWEt2RHc?oc=5",
+      "country": null,
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "Biovac targets 150 million vaccine doses a year in Cape Town expansion &nbsp;&nbsp; London Daily News",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 0,
+      "fit_top_area": "cold_chain",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Biovac",
+        "published": "2026-11-27T08:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.637069+00:00"
+    },
+    {
+      "id": "7f1cd4c71e19",
+      "source": "Signal:Institut Pasteur Dakar",
+      "title": "Made in Africa: New measles rapid diagnostic tests mark breakthrough for vaccination efforts - Gavi, the Vaccine Alliance",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEc3dWpUZUVyaW15ekxFQTZQMkVWYm9FQXpVWV9EdmhYQmZTa05YNjl2QVJmb052a3IzOVl1WHozZ2lqMmVFNVNha3R0YzJLY0pKbGwtQ1dDdEt1RXVyZmpFZkVqS0FFajF0aGJYYzFxeG9WSTBnMWVVYzZlRTB4eFF5ZWtnX0FXakJrZF9wcUp6VDU5SnJFMV9XbWJWOUwtLUp3OVk5MGZ4XzNTeVRRMTQ5VQ?oc=5",
+      "country": null,
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "Made in Africa: New measles rapid diagnostic tests mark breakthrough for vaccination efforts &nbsp;&nbsp; Gavi, the Vaccine Alliance",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 0,
+      "fit_top_area": "cold_chain",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "manufacturer": "Institut Pasteur Dakar",
+        "published": "2026-09-30T07:00:00+00:00",
+        "signal_type": "manufacturer"
+      },
+      "fetched_at": "2026-12-26T12:28:44.639514+00:00"
+    },
+    {
+      "id": "d2b9d4f66c45",
+      "source": "Signal:AVMA",
+      "title": "Gavi commits $500m to Nigeria’s immunisation programme - Realnews Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUlR4Y3d2Q1MwZ2Nud3FLNXBwNnRfOC0wN3ZaNkFtZk8xY0ttNXB4Rl9BekRhZDJ0RzBma25LYTNiQng1TDhuQmZkdVJsdW1XLWZ4RHBMd2dETC1pX2ZSVklFclZYbTZpQlBoSy1ZcjdnajRid1FfWjRxbmpRclE2LUMtZ2JuOGdnUlE?oc=5",
+      "country": "NG",
+      "deadline": null,
+      "deadline_days": null,
+      "value_usd": null,
+      "description": "Gavi commits $500m to Nigeria’s immunisation programme &nbsp;&nbsp; Realnews Magazine",
+      "fit_per_area": {
+        "cold_chain": 0,
+        "manufacturing": 0,
+        "regulatory": 0,
+        "procurement": 0,
+        "mel": 0
+      },
+      "fit_total": 0,
+      "fit_top_area": "cold_chain",
+      "breadth_bonus": 0,
+      "flags": {
+        "sanctioned": false,
+        "requires_review_sanctions": false,
+        "requires_review_eligibility": false,
+        "urgent_deadline": false,
+        "expired": false
+      },
+      "flag_notes": {
+        "sanctions": "",
+        "eligibility": ""
+      },
+      "raw": {
+        "donor": "AVMA",
+        "published": "2026-08-01T07:00:00+00:00",
+        "signal_type": "donor"
+      },
+      "fetched_at": "2026-12-26T12:28:44.640317+00:00"
+    }
+  ]
+}

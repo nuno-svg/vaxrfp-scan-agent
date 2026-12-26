@@ -1,50 +1,12 @@
 [
   {
-    "id": "d0d41d3e138b",
-    "source": "Signal:AVMA",
-    "title": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing - Gavi, the Vaccine Alliance",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDBjSDdaOVQ1LXVsTlFGeTdDMy02d1Z1LXRVLUpmdVJEVkhET29XU3VZbU9CcHdIbW9JM051LTNtOTlreHRVU080dVQ1U1BxV2J5T0FhQTNTN2hRMWZNeTktQmFVUVpKVGpjdTVONF9ucXFiM0JSNVB2YXV4dkpCeW9YMkNZSlprQ1I2ajNBUmE2QWlENVYwY3VrdXQ2aHZPVDZfUmNkeHBuWEY2WVNLbFpCeUx0M253SFE?oc=5",
-    "country": null,
-    "deadline": null,
-    "deadline_days": null,
-    "value_usd": null,
-    "description": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing &nbsp;&nbsp; Gavi, the Vaccine Alliance",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 8,
-      "regulatory": 0,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 8,
-    "fit_top_area": "manufacturing",
-    "breadth_bonus": 0,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "donor": "AVMA",
-      "published": "2026-12-11T08:00:00+00:00",
-      "signal_type": "donor"
-    },
-    "fetched_at": "2026-12-25T13:05:30.354000+00:00"
-  },
-  {
     "id": "577da7e454ae",
     "source": "World Bank",
     "title": "Mise en place d'un réseau hydrométrique, d'un système d'information hydrométéorologique pour le bassin du fleuve Bénoué et d’un système d'alerte précoce des crues pour les zones en aval du barrage de Lagdo, sur  le corridor de la Bénoué jusqu'au Nigeria",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478436",
     "country": "CA",
     "deadline": "2027-01-28",
-    "deadline_days": 34,
+    "deadline_days": 33,
     "value_usd": null,
     "description": "Invitation for Prequalification. Request for Proposals. Project: Valorization of Investments in the Valley of the Benue. Country: Cameroon. Reference: CM-MEADEN-560476-GO-RFP.",
     "fit_per_area": {
@@ -73,7 +35,7 @@
       "wb_project_id": "P166072",
       "wb_reference": "CM-MEADEN-560476-GO-RFP"
     },
-    "fetched_at": "2026-12-25T13:05:30.345545+00:00"
+    "fetched_at": "2026-12-26T12:28:44.632069+00:00"
   },
   {
     "id": "f29410280350",
@@ -82,7 +44,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478434",
     "country": "CA",
     "deadline": "2027-01-29",
-    "deadline_days": 35,
+    "deadline_days": 34,
     "value_usd": null,
     "description": "Invitation for Prequalification. Request for Proposals. Project: Valorization of Investments in the Valley of the Benue. Country: Cameroon. Reference: CM-MEADEN-574732-CW-RFP.",
     "fit_per_area": {
@@ -111,7 +73,7 @@
       "wb_project_id": "P166072",
       "wb_reference": "CM-MEADEN-574732-CW-RFP"
     },
-    "fetched_at": "2026-12-25T13:05:30.345356+00:00"
+    "fetched_at": "2026-12-26T12:28:44.631884+00:00"
   },
   {
     "id": "0b76a75c1f56",
@@ -149,83 +111,7 @@
       "published": "2026-11-25T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.349109+00:00"
-  },
-  {
-    "id": "d50e791d4503",
-    "source": "Signal:Biovac",
-    "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan - Temple Daily Telegram",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDEySDJrSmxYajdBWE81QmhwQjRpdGVab1RkVFh3M2E2NGtqeENWYjF4OTg3LUdGU0F0bEN5aGVXcjFYUlAyVWI2QmhleE5qNFZ1M0RzNUJXY2NVOU11MF9uejYyNGdfTEIxMjZ1YldEQ2ppX1cxRGwwVWh1dy0xTW9hZGlBTHVCMzd4RDJQdFhaRDZ5OVE?oc=5",
-    "country": "ZA",
-    "deadline": null,
-    "deadline_days": null,
-    "value_usd": null,
-    "description": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan &nbsp;&nbsp; Temple Daily Telegram",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 4,
-      "regulatory": 3,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 5,
-    "fit_top_area": "manufacturing",
-    "breadth_bonus": 1,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "manufacturer": "Biovac",
-      "published": "2026-11-25T19:58:20+00:00",
-      "signal_type": "manufacturer"
-    },
-    "fetched_at": "2026-12-25T13:05:30.349466+00:00"
-  },
-  {
-    "id": "0c51643e2eff",
-    "source": "Signal:Biovac",
-    "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan - Corsicana Daily Sun",
-    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOUtKdkU4cmdfRGEzX2Jta1hPd2VaRk41TzF0d21UaGtnRzdkY2RXcXlFM0QxUElSM2VBZ3Q0SDlVRG1BLVF5SWJxanJDQzlLT1pWRkFYcXZrMlB3TjhJZVMtVmhCZ19sZkZPNDNIb3V2M2tiWTlmSV9RMnl0dzc1MmEwOXFJVDB1U2E0ZVRBaENUR0RRT040RDNJMmRYZ2hsSnNORU1iNUFBMjF6ekYyRE5rOFpEdjFUaldXaEgwSmJOU0hKR1YyOFlBeXY3dkhMdWNicVRMMHRFcm0weHVoX1BqaV9oLWI2M3ZiZFNXYU11YUJHVThFdk1jOVd1bWtWSHZ0SmZYa29TajhKVU5VbUo0VUxjbXM?oc=5",
-    "country": "ZA",
-    "deadline": null,
-    "deadline_days": null,
-    "value_usd": null,
-    "description": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan &nbsp;&nbsp; Corsicana Daily Sun",
-    "fit_per_area": {
-      "cold_chain": 0,
-      "manufacturing": 4,
-      "regulatory": 3,
-      "procurement": 0,
-      "mel": 0
-    },
-    "fit_total": 5,
-    "fit_top_area": "manufacturing",
-    "breadth_bonus": 1,
-    "flags": {
-      "sanctioned": false,
-      "requires_review_sanctions": false,
-      "requires_review_eligibility": false,
-      "urgent_deadline": false,
-      "expired": false
-    },
-    "flag_notes": {
-      "sanctions": "",
-      "eligibility": ""
-    },
-    "raw": {
-      "manufacturer": "Biovac",
-      "published": "2026-11-25T08:00:00+00:00",
-      "signal_type": "manufacturer"
-    },
-    "fetched_at": "2026-12-25T13:05:30.349703+00:00"
+    "fetched_at": "2026-12-26T12:28:44.635634+00:00"
   },
   {
     "id": "4b223cee1632",
@@ -234,7 +120,7 @@
     "url": "https://ted.europa.eu/en/notice/739900-2026",
     "country": "DE",
     "deadline": "2028-11-10",
-    "deadline_days": 686,
+    "deadline_days": 685,
     "value_usd": null,
     "description": "GWQ ServicePlus AG. Die GWQ ServicePlus AG beabsichtigt, nicht exklusive Rabattvereinbarungen nach § 130a Abs. 8 SGB V zu dem o. a. Wirkstoff mit Vertragsstart zum 01.01.2027 zu schließen. Diesem Vertrag können zu jeder Zeit der Vertragslaufzeit alle interessierten Unternehmen zu den gleichen Bedingungen beitreten (Zulassungsmodell). Die GWQ geht davon aus, dass dieses Verfahren auf Grund einer fehlenden Auswahlentscheidung und mithin der diskriminierungsfreien Zugangsmöglichkeit aller pharmazeutischen Unternehmen nicht in den Anwendungsbereich des Kartellvergaberechts fällt. Die Vertragsunterlagen, die teilnehmenden Krankenkassen und deren Umsätze sowie die Termine für die Meldung des Vertrags sind auf dem Vergabeportal der GWQ ServicePlus AG unter https://vergabeportal.gwq-serviceplus.de/arzneimittel einzusehen und herunterzuladen. Bis zum Start exklusiver Verträge steht diese Übergangsvereinbarung allen Marktteilnehmern zum Beitritt offen. Bei Eingang der unterzeichneten Verträge / Erklärung und Nachweise zum 10.12.2026 kann eine erstmalige Meldung zum 01.01.2027 realisiert werden. Folgende Unterlagen sind einzureichen: unterzeichneter Vertrag in doppelter Ausfertigung; einen Nachweis über die arzneimittelrechtliche Zulassung mittels Auszug aus dem öffentlichen Teil der AMIceDatenbank; unterzeichnete Eigenerklärung (Anlage 3). Liste der vertragsgegenständlichen PZN (Anlage 4), Eigenerklärung zur EU-Verordnung (Anlage 5). Alle einzureichenden Unterlagen können mit der quali",
     "fit_per_area": {
@@ -261,7 +147,7 @@
     "raw": {
       "ted_publication_number": "739900-2026"
     },
-    "fetched_at": "2026-12-25T13:05:30.340801+00:00"
+    "fetched_at": "2026-12-26T12:28:44.627572+00:00"
   },
   {
     "id": "8cdf3c620e08",
@@ -299,7 +185,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.349229+00:00"
+    "fetched_at": "2026-12-26T12:28:44.635748+00:00"
   },
   {
     "id": "a8937d32ea5d",
@@ -337,7 +223,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.349582+00:00"
+    "fetched_at": "2026-12-26T12:28:44.635970+00:00"
   },
   {
     "id": "b40a9a86da17",
@@ -375,7 +261,7 @@
       "published": "2026-11-28T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.350285+00:00"
+    "fetched_at": "2026-12-26T12:28:44.636234+00:00"
   },
   {
     "id": "3c1e4e10bd09",
@@ -413,7 +299,7 @@
       "published": "2026-11-26T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.350522+00:00"
+    "fetched_at": "2026-12-26T12:28:44.636789+00:00"
   },
   {
     "id": "338497e67d92",
@@ -451,7 +337,7 @@
       "published": "2026-12-03T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.351301+00:00"
+    "fetched_at": "2026-12-26T12:28:44.637574+00:00"
   },
   {
     "id": "f91379b1877d",
@@ -489,7 +375,7 @@
       "published": "2026-12-03T08:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-25T13:05:30.353422+00:00"
+    "fetched_at": "2026-12-26T12:28:44.639983+00:00"
   },
   {
     "id": "fab1897fdc1b",
@@ -527,7 +413,7 @@
       "published": "2026-07-24T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-25T13:05:30.353588+00:00"
+    "fetched_at": "2026-12-26T12:28:44.640148+00:00"
   },
   {
     "id": "c0b78a3adf25",
@@ -536,7 +422,7 @@
     "url": "https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI",
     "country": "_LMIC",
     "deadline": "2027-03-01",
-    "deadline_days": 66,
+    "deadline_days": 65,
     "value_usd": null,
     "description": "Learn more about our work and how we help accelerate the global health response. Explore how our investments are shaping disease responses. Financial grants to accelerate innovation in global health. Learn more about the difference our work makes in the lives of people in low- and middle-income countries. External evaluations provide independent assessments of our work. Explore the technologies and interventions we're working on. Explore how innovation and partnerships have transformed access to quality health products – and the work that lies ahead. See where our work is being mentioned in the media world. Resources for journalists and media representatives. Explore upcoming speaking engagements and events. How pooled testing could help expand access to tuberculosis (TB) testing MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Call for expressions of interest (EOI) – Stage 2: Expanding access to quality-assured caffeine citrate for the management of apnea of prematurity MPP and Ferring sign heat-stable carbetocin licence and invite generic manufacturers to apply, as part of broader Unitaid access strategy Dr. Luis Pizarro takes up role as Unitaid Executive Director Unitaid Board Chair joins Zambia’s Vice President in World AIDS Day commemoration When extreme heat becomes a pregnancy risk A small device could transform access to testing for multiple diseases A smart investment: The econom",
     "fit_per_area": {
@@ -561,7 +447,7 @@
       "eligibility": ""
     },
     "raw": {},
-    "fetched_at": "2026-12-25T13:05:30.336282+00:00"
+    "fetched_at": "2026-12-26T12:28:44.623059+00:00"
   },
   {
     "id": "fce3c6e0e38b",
@@ -570,7 +456,7 @@
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487895",
     "country": "MA",
     "deadline": "2026-12-28",
-    "deadline_days": 3,
+    "deadline_days": 2,
     "value_usd": null,
     "description": "Request for Expression of Interest. Consultant Qualification  Selection. Project: Transforming Fisheries Sector Management in South-West Indian Ocean Region and Maldives Project (Tra. Country: Maldives. Reference: MV-MOFMRA-580276-CS-CQS.",
     "fit_per_area": {
@@ -599,7 +485,7 @@
       "wb_project_id": "P179242",
       "wb_reference": "MV-MOFMRA-580276-CS-CQS"
     },
-    "fetched_at": "2026-12-25T13:05:30.346210+00:00"
+    "fetched_at": "2026-12-26T12:28:44.632731+00:00"
   },
   {
     "id": "8949697b96e7",
@@ -637,7 +523,7 @@
       "published": "2026-11-26T08:05:03+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.349339+00:00"
+    "fetched_at": "2026-12-26T12:28:44.635853+00:00"
   },
   {
     "id": "3934ce1ad0eb",
@@ -675,7 +561,7 @@
       "published": "2026-12-10T08:45:34+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.350016+00:00"
+    "fetched_at": "2026-12-26T12:28:44.636544+00:00"
   },
   {
     "id": "45d415eac8a1",
@@ -713,7 +599,7 @@
       "published": "2026-11-27T08:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.350801+00:00"
+    "fetched_at": "2026-12-26T12:28:44.637069+00:00"
   },
   {
     "id": "7f1cd4c71e19",
@@ -751,7 +637,7 @@
       "published": "2026-09-30T07:00:00+00:00",
       "signal_type": "manufacturer"
     },
-    "fetched_at": "2026-12-25T13:05:30.352939+00:00"
+    "fetched_at": "2026-12-26T12:28:44.639514+00:00"
   },
   {
     "id": "d2b9d4f66c45",
@@ -789,6 +675,6 @@
       "published": "2026-08-01T07:00:00+00:00",
       "signal_type": "donor"
     },
-    "fetched_at": "2026-12-25T13:05:30.354172+00:00"
+    "fetched_at": "2026-12-26T12:28:44.640317+00:00"
   }
 ]
