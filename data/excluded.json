@@ -7,7 +7,7 @@
     "country": "DE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.597767+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990107+00:00"
   },
   {
     "id": "6405485e9e15",
@@ -17,7 +17,7 @@
     "country": "SE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.597827+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990156+00:00"
   },
   {
     "id": "20b06404ff5c",
@@ -27,7 +27,7 @@
     "country": "BE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.597889+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990221+00:00"
   },
   {
     "id": "b2fcd8006070",
@@ -37,7 +37,7 @@
     "country": "IE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.597972+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990293+00:00"
   },
   {
     "id": "62c98b330c87",
@@ -47,7 +47,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598020+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990333+00:00"
   },
   {
     "id": "77e76331b1fd",
@@ -57,7 +57,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598062+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990368+00:00"
   },
   {
     "id": "976cccaced25",
@@ -67,7 +67,7 @@
     "country": "DK",
     "exclusion_reason": "Hard sanctions (text match): Iran",
     "exclusion_type": "sanctioned",
-    "excluded_at": "2026-12-30T13:42:21.598089+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990391+00:00"
   },
   {
     "id": "4c9f16b8d8f4",
@@ -77,7 +77,7 @@
     "country": "AT",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598277+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990547+00:00"
   },
   {
     "id": "f208a31be014",
@@ -87,7 +87,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598318+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990582+00:00"
   },
   {
     "id": "a14cd2a38a9f",
@@ -97,7 +97,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598478+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990734+00:00"
   },
   {
     "id": "ae6083339fe9",
@@ -107,7 +107,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598583+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990813+00:00"
   },
   {
     "id": "4897c3d0c254",
@@ -117,7 +117,7 @@
     "country": "FI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598753+00:00"
+    "excluded_at": "2026-12-31T13:56:02.990960+00:00"
   },
   {
     "id": "f1c04bd4b725",
@@ -127,7 +127,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598810+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991007+00:00"
   },
   {
     "id": "410c2ad9be07",
@@ -137,7 +137,7 @@
     "country": "SI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598889+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991070+00:00"
   },
   {
     "id": "13f7cb1ccad9",
@@ -147,7 +147,7 @@
     "country": "IT",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.598932+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991107+00:00"
   },
   {
     "id": "419d2155e7b4",
@@ -155,9 +155,9 @@
     "title": "Estonia – Company health services – Töötervishoiuteenuse tellimine",
     "url": "https://ted.europa.eu/en/notice/756841-2026",
     "country": "EE",
-    "exclusion_reason": "expired (deadline was 2026-11-09, 51 days ago)",
+    "exclusion_reason": "expired (deadline was 2026-11-09, 52 days ago)",
     "exclusion_type": "expired",
-    "excluded_at": "2026-12-30T13:42:21.599004+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991165+00:00"
   },
   {
     "id": "6f113f8c375a",
@@ -167,7 +167,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599059+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991222+00:00"
   },
   {
     "id": "1e2ec3c12aec",
@@ -175,9 +175,9 @@
     "title": "Estonia – Ultrasonic unit – Üldradioloogilise ultraheliseadme ostmine",
     "url": "https://ted.europa.eu/en/notice/756909-2026",
     "country": "EE",
-    "exclusion_reason": "expired (deadline was 2026-12-03, 27 days ago)",
+    "exclusion_reason": "expired (deadline was 2026-12-03, 28 days ago)",
     "exclusion_type": "expired",
-    "excluded_at": "2026-12-30T13:42:21.599180+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991326+00:00"
   },
   {
     "id": "ebd68f4889fd",
@@ -187,7 +187,7 @@
     "country": "HR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599290+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991420+00:00"
   },
   {
     "id": "de0da403ac2e",
@@ -197,7 +197,7 @@
     "country": "DE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599365+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991485+00:00"
   },
   {
     "id": "c4422133f437",
@@ -207,7 +207,7 @@
     "country": "CH",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599408+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991521+00:00"
   },
   {
     "id": "990077584231",
@@ -217,7 +217,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599459+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991564+00:00"
   },
   {
     "id": "3432fa13cd82",
@@ -227,7 +227,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599496+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991594+00:00"
   },
   {
     "id": "b693d7c0d675",
@@ -237,7 +237,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599617+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991681+00:00"
   },
   {
     "id": "f1dec3eae1a5",
@@ -247,7 +247,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599655+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991713+00:00"
   },
   {
     "id": "914dcca6199b",
@@ -257,7 +257,7 @@
     "country": "DK",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599927+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991931+00:00"
   },
   {
     "id": "d08f491e6279",
@@ -267,7 +267,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.599999+00:00"
+    "excluded_at": "2026-12-31T13:56:02.991992+00:00"
   },
   {
     "id": "cffb867a95f4",
@@ -277,7 +277,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600053+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992039+00:00"
   },
   {
     "id": "eeb20175b309",
@@ -287,7 +287,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600094+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992077+00:00"
   },
   {
     "id": "18fd8537138e",
@@ -297,7 +297,7 @@
     "country": "BE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600161+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992133+00:00"
   },
   {
     "id": "f5a0829db066",
@@ -307,7 +307,7 @@
     "country": "AN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600215+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992180+00:00"
   },
   {
     "id": "7905fdfe1f91",
@@ -317,7 +317,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600270+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992238+00:00"
   },
   {
     "id": "a83cd2a8e235",
@@ -327,7 +327,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600319+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992280+00:00"
   },
   {
     "id": "f1acf45f9a06",
@@ -337,7 +337,7 @@
     "country": "PL",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600392+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992338+00:00"
   },
   {
     "id": "d7c544f171ae",
@@ -347,7 +347,7 @@
     "country": "DK",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600556+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992464+00:00"
   },
   {
     "id": "f12ba38b2103",
@@ -357,7 +357,7 @@
     "country": "ES",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600624+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992519+00:00"
   },
   {
     "id": "1376a51d4b18",
@@ -367,7 +367,7 @@
     "country": "FI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600933+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992775+00:00"
   },
   {
     "id": "9493a96d21fa",
@@ -377,7 +377,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.600990+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992823+00:00"
   },
   {
     "id": "b6314bee20bd",
@@ -387,7 +387,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601056+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992880+00:00"
   },
   {
     "id": "9817caa21dd2",
@@ -397,7 +397,7 @@
     "country": "AN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601152+00:00"
+    "excluded_at": "2026-12-31T13:56:02.992962+00:00"
   },
   {
     "id": "5010478db52f",
@@ -407,7 +407,7 @@
     "country": "NO",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601200+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993002+00:00"
   },
   {
     "id": "5cd06ecc0cfd",
@@ -417,7 +417,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601244+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993040+00:00"
   },
   {
     "id": "4c8148811ff8",
@@ -427,7 +427,7 @@
     "country": "FI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601286+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993074+00:00"
   },
   {
     "id": "49ea88af0912",
@@ -437,7 +437,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601315+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993098+00:00"
   },
   {
     "id": "5b31ea8a1a73",
@@ -447,7 +447,7 @@
     "country": "FR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601366+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993140+00:00"
   },
   {
     "id": "83df91c8e5de",
@@ -457,7 +457,7 @@
     "country": "BE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601474+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993247+00:00"
   },
   {
     "id": "0f7a9b0ecb24",
@@ -467,7 +467,7 @@
     "country": "IE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601550+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993301+00:00"
   },
   {
     "id": "2d6dd5d981ae",
@@ -477,7 +477,7 @@
     "country": "AN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601637+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993374+00:00"
   },
   {
     "id": "27f0f37aadd1",
@@ -487,7 +487,7 @@
     "country": "HR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601667+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993398+00:00"
   },
   {
     "id": "8558e1c7976b",
@@ -497,7 +497,7 @@
     "country": "NL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601747+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993467+00:00"
   },
   {
     "id": "562bfb7b5a84",
@@ -507,7 +507,7 @@
     "country": "EL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601786+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993501+00:00"
   },
   {
     "id": "ced1d8d505ac",
@@ -517,7 +517,7 @@
     "country": "LT",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601836+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993543+00:00"
   },
   {
     "id": "2357b3bb4b4d",
@@ -527,7 +527,7 @@
     "country": "PT",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601884+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993583+00:00"
   },
   {
     "id": "ca883f62edc3",
@@ -537,7 +537,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601917+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993611+00:00"
   },
   {
     "id": "c497643a98e5",
@@ -547,7 +547,7 @@
     "country": "FI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.601968+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993653+00:00"
   },
   {
     "id": "19af3c16f210",
@@ -557,7 +557,7 @@
     "country": "LU",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602026+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993704+00:00"
   },
   {
     "id": "4559ea238d28",
@@ -567,7 +567,7 @@
     "country": "FI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602090+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993759+00:00"
   },
   {
     "id": "b914cc4323f8",
@@ -577,7 +577,7 @@
     "country": "DK",
     "exclusion_reason": "Hard sanctions (text match): Iran",
     "exclusion_type": "sanctioned",
-    "excluded_at": "2026-12-30T13:42:21.602111+00:00"
+    "excluded_at": "2026-12-31T13:56:02.993777+00:00"
   },
   {
     "id": "56f81f61cf92",
@@ -587,7 +587,7 @@
     "country": "DK",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602386+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994000+00:00"
   },
   {
     "id": "275d33891a8a",
@@ -597,7 +597,7 @@
     "country": "FR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602436+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994043+00:00"
   },
   {
     "id": "07e303add77b",
@@ -607,7 +607,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602517+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994111+00:00"
   },
   {
     "id": "d4cd9f8711c3",
@@ -617,7 +617,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602667+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994240+00:00"
   },
   {
     "id": "b438895f1c46",
@@ -627,7 +627,7 @@
     "country": "AN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602709+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994274+00:00"
   },
   {
     "id": "b7ae275cd9a6",
@@ -637,7 +637,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602871+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994411+00:00"
   },
   {
     "id": "2a07eb81ad77",
@@ -647,7 +647,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.602933+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994462+00:00"
   },
   {
     "id": "2bd1e49f9e18",
@@ -655,9 +655,9 @@
     "title": "Germany – Medical equipments, pharmaceuticals and personal care products – 1/DLII6/VM153 - RV Delta-Xpress-Fertigschienen, divers",
     "url": "https://ted.europa.eu/en/notice/759279-2026",
     "country": "DE",
-    "exclusion_reason": "expired (deadline was 2026-11-03, 57 days ago)",
+    "exclusion_reason": "expired (deadline was 2026-11-03, 58 days ago)",
     "exclusion_type": "expired",
-    "excluded_at": "2026-12-30T13:42:21.603011+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994526+00:00"
   },
   {
     "id": "a18daeabc78f",
@@ -667,7 +667,7 @@
     "country": "DE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603080+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994582+00:00"
   },
   {
     "id": "fc202c67d3ab",
@@ -677,7 +677,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603113+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994610+00:00"
   },
   {
     "id": "5c8242cf3c01",
@@ -687,7 +687,7 @@
     "country": "FI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603168+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994656+00:00"
   },
   {
     "id": "725a774e5615",
@@ -697,7 +697,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603226+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994705+00:00"
   },
   {
     "id": "23ec31470bd5",
@@ -707,7 +707,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603264+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994737+00:00"
   },
   {
     "id": "7329670b630b",
@@ -717,7 +717,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603316+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994780+00:00"
   },
   {
     "id": "797f72cab11e",
@@ -727,7 +727,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603371+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994826+00:00"
   },
   {
     "id": "3fcf6ffed7f0",
@@ -735,9 +735,9 @@
     "title": "Belgium – Company health services – AANSTELLING VAN EEN EXTERNE DIENST VOOR PREVENTIE EN BESCHERMING OP HET WERK VOOR HET PALEIS VOOR SCHONE KUNSTEN VAN BRUSSEL",
     "url": "https://ted.europa.eu/en/notice/759571-2026",
     "country": "BE",
-    "exclusion_reason": "expired (deadline was 2026-11-04, 56 days ago)",
+    "exclusion_reason": "expired (deadline was 2026-11-04, 57 days ago)",
     "exclusion_type": "expired",
-    "excluded_at": "2026-12-30T13:42:21.603572+00:00"
+    "excluded_at": "2026-12-31T13:56:02.994991+00:00"
   },
   {
     "id": "bd55847a1a35",
@@ -747,7 +747,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603618+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995026+00:00"
   },
   {
     "id": "b1bc82604312",
@@ -757,7 +757,7 @@
     "country": "CH",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603705+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995099+00:00"
   },
   {
     "id": "60ec9eec7c41",
@@ -767,7 +767,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603758+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995143+00:00"
   },
   {
     "id": "782d2c9a9393",
@@ -777,7 +777,7 @@
     "country": "HR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603797+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995173+00:00"
   },
   {
     "id": "3d8e6c593ce3",
@@ -787,7 +787,7 @@
     "country": "FR",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603855+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995228+00:00"
   },
   {
     "id": "1d1c2e4fbfbe",
@@ -797,7 +797,7 @@
     "country": "DE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603922+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995282+00:00"
   },
   {
     "id": "24c1c77cdce4",
@@ -807,7 +807,7 @@
     "country": "CZ",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.603979+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995332+00:00"
   },
   {
     "id": "de650f100357",
@@ -817,7 +817,7 @@
     "country": "DE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604016+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995363+00:00"
   },
   {
     "id": "9f22b1a0f0fe",
@@ -827,7 +827,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604070+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995409+00:00"
   },
   {
     "id": "c32f652ed655",
@@ -837,7 +837,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604138+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995466+00:00"
   },
   {
     "id": "10c22a533c58",
@@ -847,7 +847,7 @@
     "country": "HR",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604195+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995513+00:00"
   },
   {
     "id": "5f5a1b015efc",
@@ -857,7 +857,7 @@
     "country": "PL",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604247+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995557+00:00"
   },
   {
     "id": "4cbe86e183c2",
@@ -867,7 +867,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604297+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995599+00:00"
   },
   {
     "id": "1fe0e1420045",
@@ -877,7 +877,7 @@
     "country": "HR",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604351+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995643+00:00"
   },
   {
     "id": "c8143e6939d6",
@@ -887,7 +887,7 @@
     "country": "SE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604381+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995667+00:00"
   },
   {
     "id": "21665c237a85",
@@ -897,7 +897,7 @@
     "country": "CH",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604420+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995700+00:00"
   },
   {
     "id": "dfa2a01e6db5",
@@ -907,7 +907,7 @@
     "country": "DK",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604483+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995753+00:00"
   },
   {
     "id": "ca960dc1f863",
@@ -917,7 +917,7 @@
     "country": "AN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.604559+00:00"
+    "excluded_at": "2026-12-31T13:56:02.995808+00:00"
   },
   {
     "id": "fc837c83bab9",
@@ -925,9 +925,9 @@
     "title": "Poland – Medicinal products for the blood and blood-forming organs – Koncentrat rekombinowanego ludzkiego czynnika von Willebranda (rVWF) wraz z dostawą do Regionalnych Centrów Krwiodawstwa i Krwiolecznictwa. Część 1- 4",
     "url": "https://ted.europa.eu/en/notice/760491-2026",
     "country": "PL",
-    "exclusion_reason": "expired (deadline was 2026-11-09, 51 days ago)",
+    "exclusion_reason": "expired (deadline was 2026-11-09, 52 days ago)",
     "exclusion_type": "expired",
-    "excluded_at": "2026-12-30T13:42:21.604791+00:00"
+    "excluded_at": "2026-12-31T13:56:02.996006+00:00"
   },
   {
     "id": "db22dc482374",
@@ -935,9 +935,9 @@
     "title": "Germany – Medical equipments, pharmaceuticals and personal care products – 1/DLII6/VM153 - RV Delta-Xpress-Fertigschienen, divers",
     "url": "https://ted.europa.eu/en/notice/760571-2026",
     "country": "DE",
-    "exclusion_reason": "expired (deadline was 2026-11-03, 57 days ago)",
+    "exclusion_reason": "expired (deadline was 2026-11-03, 58 days ago)",
     "exclusion_type": "expired",
-    "excluded_at": "2026-12-30T13:42:21.604866+00:00"
+    "excluded_at": "2026-12-31T13:56:02.996066+00:00"
   },
   {
     "id": "4d75518da918",
@@ -947,7 +947,7 @@
     "country": "DE",
     "exclusion_reason": "no_service_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.605123+00:00"
+    "excluded_at": "2026-12-31T13:56:02.996279+00:00"
   },
   {
     "id": "78720cc7b145",
@@ -957,7 +957,7 @@
     "country": "FI",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.605185+00:00"
+    "excluded_at": "2026-12-31T13:56:02.996330+00:00"
   },
   {
     "id": "30100e0077ec",
@@ -967,7 +967,7 @@
     "country": "CZ",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.605255+00:00"
+    "excluded_at": "2026-12-31T13:56:02.996389+00:00"
   },
   {
     "id": "bca2d46ffcd7",
@@ -977,7 +977,7 @@
     "country": "_LMIC",
     "exclusion_reason": "bmgf_no_vaccine_in_head",
     "exclusion_type": "bmgf_strict",
-    "excluded_at": "2026-12-30T13:42:21.605504+00:00"
+    "excluded_at": "2026-12-31T13:56:02.996584+00:00"
   },
   {
     "id": "029e8c2f5c9a",
@@ -987,7 +987,7 @@
     "country": "MW",
     "exclusion_reason": "goods_tender (matched: 'construction of')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.607734+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998080+00:00"
   },
   {
     "id": "726d740c5564",
@@ -997,7 +997,7 @@
     "country": "TA",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.607773+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998112+00:00"
   },
   {
     "id": "2954d93b42c3",
@@ -1007,7 +1007,7 @@
     "country": "MA",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.607819+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998149+00:00"
   },
   {
     "id": "ad99a8477301",
@@ -1017,7 +1017,7 @@
     "country": "CO",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.607885+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998214+00:00"
   },
   {
     "id": "6362e45157b1",
@@ -1027,7 +1027,7 @@
     "country": "MZ",
     "exclusion_reason": "goods_tender (matched: 'procurement of equipment')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.608120+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998399+00:00"
   },
   {
     "id": "4f7eaff65adc",
@@ -1037,7 +1037,7 @@
     "country": "BR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608162+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998433+00:00"
   },
   {
     "id": "943de5ae352a",
@@ -1047,7 +1047,7 @@
     "country": "BR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608201+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998466+00:00"
   },
   {
     "id": "e4ccba4a69ea",
@@ -1057,7 +1057,7 @@
     "country": "CH",
     "exclusion_reason": "goods_tender (matched: 'procurement of vehicles')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.608217+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998481+00:00"
   },
   {
     "id": "377990365956",
@@ -1067,7 +1067,7 @@
     "country": "RW",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608256+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998515+00:00"
   },
   {
     "id": "69790710a1d5",
@@ -1077,7 +1077,7 @@
     "country": "PE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608299+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998551+00:00"
   },
   {
     "id": "513187af6bf4",
@@ -1087,7 +1087,7 @@
     "country": "WE",
     "exclusion_reason": "goods_tender (matched: 'supply and installation')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.608316+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998566+00:00"
   },
   {
     "id": "fec812a53099",
@@ -1097,7 +1097,7 @@
     "country": "ES",
     "exclusion_reason": "goods_tender (matched: 'supply and delivery')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.608333+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998581+00:00"
   },
   {
     "id": "7279deb74ef7",
@@ -1107,7 +1107,7 @@
     "country": "CO",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608395+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998634+00:00"
   },
   {
     "id": "4089fe700fc6",
@@ -1117,7 +1117,7 @@
     "country": "TU",
     "exclusion_reason": "goods_tender (matched: 'construction of')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.608431+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998664+00:00"
   },
   {
     "id": "0372b32143f7",
@@ -1127,7 +1127,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608573+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998777+00:00"
   },
   {
     "id": "34b015b4d951",
@@ -1137,7 +1137,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608614+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998810+00:00"
   },
   {
     "id": "2111645a01de",
@@ -1147,7 +1147,7 @@
     "country": "CH",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.608647+00:00"
+    "excluded_at": "2026-12-31T13:56:02.998837+00:00"
   },
   {
     "id": "499691c53ed7",
@@ -1157,7 +1157,7 @@
     "country": "SY",
     "exclusion_reason": "Hard sanctions: Syria",
     "exclusion_type": "sanctioned",
-    "excluded_at": "2026-12-30T13:42:21.609595+00:00"
+    "excluded_at": "2026-12-31T13:56:02.999517+00:00"
   },
   {
     "id": "d1552ef59986",
@@ -1167,7 +1167,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.609642+00:00"
+    "excluded_at": "2026-12-31T13:56:02.999554+00:00"
   },
   {
     "id": "d073eb4ddbc1",
@@ -1177,7 +1177,7 @@
     "country": "SY",
     "exclusion_reason": "Hard sanctions: Syria",
     "exclusion_type": "sanctioned",
-    "excluded_at": "2026-12-30T13:42:21.610183+00:00"
+    "excluded_at": "2026-12-31T13:56:02.999951+00:00"
   },
   {
     "id": "95d317fd8fde",
@@ -1187,7 +1187,7 @@
     "country": null,
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.611035+00:00"
+    "excluded_at": "2026-12-31T13:56:03.000564+00:00"
   },
   {
     "id": "ce2a26c89814",
@@ -1197,7 +1197,7 @@
     "country": null,
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.611483+00:00"
+    "excluded_at": "2026-12-31T13:56:03.000903+00:00"
   },
   {
     "id": "308452b7a3b1",
@@ -1207,7 +1207,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.611525+00:00"
+    "excluded_at": "2026-12-31T13:56:03.000943+00:00"
   },
   {
     "id": "33196f98e4b2",
@@ -1217,7 +1217,7 @@
     "country": "AN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.611575+00:00"
+    "excluded_at": "2026-12-31T13:56:03.000976+00:00"
   },
   {
     "id": "a8bb65ec472e",
@@ -1227,7 +1227,7 @@
     "country": "ES",
     "exclusion_reason": "goods_tender (matched: 'supply and delivery')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.611593+00:00"
+    "excluded_at": "2026-12-31T13:56:03.000991+00:00"
   },
   {
     "id": "84fcdbbe69aa",
@@ -1237,7 +1237,7 @@
     "country": "SY",
     "exclusion_reason": "Hard sanctions: Syria",
     "exclusion_type": "sanctioned",
-    "excluded_at": "2026-12-30T13:42:21.612097+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001372+00:00"
   },
   {
     "id": "f6048ce1cbbc",
@@ -1247,7 +1247,7 @@
     "country": "BR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612136+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001404+00:00"
   },
   {
     "id": "260e6d177cd0",
@@ -1257,17 +1257,7 @@
     "country": "LE",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612170+00:00"
-  },
-  {
-    "id": "41945100374d",
-    "source": "World Bank",
-    "title": "Recrutement d'un (e) coordonnateur (trice) pour le compte du Projet WURI",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487127",
-    "country": "WE",
-    "exclusion_reason": "no_domain_match",
-    "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612206+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001434+00:00"
   },
   {
     "id": "f8648e5dd3e8",
@@ -1277,7 +1267,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612262+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001482+00:00"
   },
   {
     "id": "caab0e950cba",
@@ -1287,7 +1277,7 @@
     "country": "MW",
     "exclusion_reason": "goods_tender (matched: 'supply and delivery')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.612576+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001714+00:00"
   },
   {
     "id": "150a206a2d48",
@@ -1297,7 +1287,7 @@
     "country": "UK",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612611+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001742+00:00"
   },
   {
     "id": "a831238a0161",
@@ -1307,7 +1297,7 @@
     "country": "AN",
     "exclusion_reason": "goods_tender (matched: 'construction of')",
     "exclusion_type": "goods",
-    "excluded_at": "2026-12-30T13:42:21.612643+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001770+00:00"
   },
   {
     "id": "af7e89451d8e",
@@ -1317,7 +1307,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612685+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001809+00:00"
   },
   {
     "id": "9b466128d488",
@@ -1327,7 +1317,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612719+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001837+00:00"
   },
   {
     "id": "ea1145c6c925",
@@ -1337,7 +1327,7 @@
     "country": "BR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612756+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001869+00:00"
   },
   {
     "id": "ecc07d7f9c9b",
@@ -1347,7 +1337,7 @@
     "country": "BR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612789+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001897+00:00"
   },
   {
     "id": "77474f34f27f",
@@ -1357,17 +1347,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612821+00:00"
-  },
-  {
-    "id": "e6e607b45c8f",
-    "source": "World Bank",
-    "title": "Consulting services for an Administrative Assistant",
-    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487717",
-    "country": "CA",
-    "exclusion_reason": "no_domain_match",
-    "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612852+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001924+00:00"
   },
   {
     "id": "4b871f6eee09",
@@ -1377,7 +1357,7 @@
     "country": "BR",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612885+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001951+00:00"
   },
   {
     "id": "2362aef199f8",
@@ -1387,7 +1367,7 @@
     "country": "IN",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.612923+00:00"
+    "excluded_at": "2026-12-31T13:56:03.001984+00:00"
   },
   {
     "id": "193b58b86cf4",
@@ -1397,7 +1377,7 @@
     "country": "ZA",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.616139+00:00"
+    "excluded_at": "2026-12-31T13:56:03.004424+00:00"
   },
   {
     "id": "30c3c2fdc208",
@@ -1407,7 +1387,7 @@
     "country": "ZA",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.616280+00:00"
+    "excluded_at": "2026-12-31T13:56:03.004540+00:00"
   },
   {
     "id": "d0cc8f8b5287",
@@ -1417,7 +1397,7 @@
     "country": null,
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.616612+00:00"
+    "excluded_at": "2026-12-31T13:56:03.004784+00:00"
   },
   {
     "id": "e21f6c228ce4",
@@ -1427,7 +1407,7 @@
     "country": null,
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.617008+00:00"
+    "excluded_at": "2026-12-31T13:56:03.005091+00:00"
   },
   {
     "id": "6c400abbe594",
@@ -1437,7 +1417,7 @@
     "country": null,
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.617372+00:00"
+    "excluded_at": "2026-12-31T13:56:03.005396+00:00"
   },
   {
     "id": "b78aa770f025",
@@ -1447,7 +1427,7 @@
     "country": null,
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.617745+00:00"
+    "excluded_at": "2026-12-31T13:56:03.005686+00:00"
   },
   {
     "id": "8b5851eae0b7",
@@ -1457,7 +1437,7 @@
     "country": null,
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.618162+00:00"
+    "excluded_at": "2026-12-31T13:56:03.006015+00:00"
   },
   {
     "id": "3773cf0161e7",
@@ -1467,6 +1447,6 @@
     "country": "RW",
     "exclusion_reason": "no_domain_match",
     "exclusion_type": "gate",
-    "excluded_at": "2026-12-30T13:42:21.618446+00:00"
+    "excluded_at": "2026-12-31T13:56:03.006253+00:00"
   }
 ]
